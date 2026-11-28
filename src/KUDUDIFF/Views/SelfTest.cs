@@ -419,7 +419,7 @@ namespace Demo
             Step("Options window", () => Show(OptionsWindow.Build(main, main.CompareOptions, o => { })));
             Step("Settings window", () => Show(new SettingsWindow(main)));
             Step("About window", () => Show(About.Build(main)));
-            foreach (var (code, settings, compare) in new[] { ("ml", "ക്രമീകരണങ്ങൾ", "താരതമ്യ ക്രമീകരണങ്ങൾ"), ("hi", "सेटिंग्स", "तुलना के विकल्प"), ("ar", "الإعدادات", "خيارات المقارنة") })
+            foreach (var (code, settings, compare) in new[] { ("ml", "ക്രമീകരണങ്ങൾ", "താരതമ്യ ക്രമീകരണങ്ങൾ"), ("hi", "सेटिंग्स", "तुलना के विकल्प"), ("ar", "الإعدادات", "خيارات المقارنة"), ("ta", "அமைப்புகள்", "ஒப்பீட்டு விருப்பங்கள்") })
                 Step("In another language: " + code, () =>
                 {
                     LangUi.Use(code);
@@ -588,7 +588,7 @@ namespace Demo
                     ThemeManager.Apply(ThemeMode.Light);
                 });
 
-                foreach (var (code, hide) in new[] { ("ml", "ഒരുപോലെയുള്ളവ മറയ്ക്കുക"), ("ar", "إخفاء المتطابق") })
+                foreach (var (code, hide) in new[] { ("ml", "ഒരുപോലെയുള്ളവ മറയ്ക്കുക"), ("ar", "إخفاء المتطابق"), ("ta", "ஒன்றானவற்றை மறை") })
                     Step("Folder window in another language: " + code, () =>
                     {
                         LangUi.Use(code);

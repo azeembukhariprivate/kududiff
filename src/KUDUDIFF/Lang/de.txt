@@ -1,0 +1,358 @@
+Only the first two folders are compared.	Nur die ersten beiden Ordner werden verglichen.
+Only the first two files are compared.	Nur die ersten beiden Dateien werden verglichen.
+{0} files were chosen; the first two are compared.	{0} Dateien wurden gewählt; die ersten beiden werden verglichen.
+Now choose the second file: right-click it → Compare with KUDUDIFF, drop it on the right, or use Open.	Wählen Sie jetzt die zweite Datei: Rechtsklick darauf → Mit KUDUDIFF vergleichen, rechts ablegen oder Öffnen nutzen.
+{0} folders were chosen; the first two are compared.	{0} Ordner wurden gewählt; die ersten beiden werden verglichen.
+Now choose the second folder: right-click it → Compare with KUDUDIFF, drop it here, or use Choose.	Wählen Sie jetzt den zweiten Ordner: Rechtsklick darauf → Mit KUDUDIFF vergleichen, hier ablegen oder Wählen nutzen.
+timeout	timeout
+Something went wrong:\n\n{0}	Etwas ist schiefgelaufen:\n\n{0}
+Azeem Bukhari	Azeem Bukhari
+less than a second	weniger als eine Sekunde
+{0} h {1} min	{0} Std. {1} Min.
+{0} min {1} s	{0} Min. {1} Sek.
+{0} L{1}+{2} R{3}+{4}	{0} L{1}+{2} R{3}+{4}
+Move L{0} -> R{1} ({2})	Move L{0} -> R{1} ({2})
+No differences (with the ignore options on)	Keine Unterschiede (mit den Ignorier-Optionen)
+The files are identical	Die Dateien sind identisch
+1 change	1 Änderung
+{0} changes	{0} Änderungen
+{0} added, {1} removed	{0} hinzugefügt, {1} entfernt
+1 moved block	1 verschobener Block
+{0} moved blocks	{0} verschobene Blöcke
+\\ No newline at end of file	\\ No newline at end of file
+chg l	chg l
+del	del
+chg r	chg r
+ins	ins
+mid	mid
+patience comparison	Geduldiger Vergleich
+standard comparison	Standardvergleich
+spaces at line ends ignored	Leerzeichen am Zeilenende ignoriert
+amount of spaces ignored	Anzahl der Leerzeichen ignoriert
+all spaces ignored	alle Leerzeichen ignoriert
+case ignored	Groß-/Kleinschreibung ignoriert
+blank lines ignored	Leerzeilen ignoriert
+line endings compared	Zeilenenden verglichen
+1 ignore pattern	1 Ignorier-Muster
+{0} ignore patterns	{0} Ignorier-Muster
+The folder "{0}" isn't there.	Der Ordner „{0}“ ist nicht da.
+Both sides are the same folder.	Beide Seiten sind derselbe Ordner.
+One folder is inside the other, so they can't be compared.	Ein Ordner liegt im anderen, daher können sie nicht verglichen werden.
+Both folders are empty	Beide Ordner sind leer
+The folders are the same: {0}	Die Ordner sind gleich: {0}
+{0} different	{0} verschieden
+{0} only on the left	{0} nur links
+{0} only on the right	{0} nur rechts
+{0} couldn't be read	{0} konnten nicht gelesen werden
+{0} the same	{0} gleich
+Files: {0}	Dateien: {0}
+Same	Gleich
+Different	Verschieden
+Only on the left	Nur links
+Only on the right	Nur rechts
+Couldn't be read	Konnte nicht gelesen werden
+{0}.tmp	{0}.tmp
+{0}.old	{0}.old
+{0}.bak	{0}.bak
+{0} left out	{0} ausgelassen
+files that are the same aren't listed	gleiche Dateien werden nicht aufgeführt
+Name	Name
+What	Was
+Left size	Größe links
+Left changed	Links geändert
+Right size	Größe rechts
+Right changed	Rechts geändert
+dir	dir
+px" title="	px" title="
+Made with {0} on {1}	Erstellt mit {0} am {1}
+user	user
+KUDUDIFF hub	KUDUDIFF hub
+Theme	Design
+Algorithm	Algorithm
+Whitespace	Whitespace
+Inline	Inline
+Recent	Zuletzt verwendet
+Compare with KUDUDIFF	Mit KUDUDIFF vergleichen
+Player	Player
+"{0}" --pick "%1"	"{0}" --pick "%1"
+UTF-8 with BOM	UTF-8 with BOM
+UTF-16 BE	UTF-16 BE
+UTF-16 LE	UTF-16 LE
+The file wasn't found: {0}	Die Datei wurde nicht gefunden: {0}
+"{0}" is too big to compare ({1} MB; the limit is {2} MB).	„{0}“ ist zu groß zum Vergleichen ({1} MB; die Grenze ist {2} MB).
+This looks like a binary file, not text. KUDUDIFF compares text and code files.	Das sieht nach einer Binärdatei aus, nicht nach Text. KUDUDIFF vergleicht Text- und Codedateien.
+The file has no name yet.	Die Datei hat noch keinen Namen.
+"{0}" is read-only.	„{0}“ ist schreibgeschützt.
+Windows (CRLF)	Windows (CRLF)
+Unix (LF)	Unix (LF)
+Old Mac (CR)	Old Mac (CR)
+Mixed line endings	Gemischte Zeilenenden
+One line	Eine Zeile
+Missing theme resource {0}	Missing theme resource {0}
+Light	Hell
+Styles	Styles
+Dark	Dunkel
+Application	Application
+Consolas, Cascadia Mono, Courier New	Consolas, Cascadia Mono, Courier New
+Left file	Linke Datei
+Right file	Rechte Datei
+Open…	Öffnen…
+Choose the left file	Die linke Datei wählen
+Choose the right file	Die rechte Datei wählen
+Save	Speichern
+Save this file (Ctrl+S)	Diese Datei speichern (Strg+S)
+Open a file…	Eine Datei öffnen…
+Drop the left file here	Die linke Datei hier ablegen
+Drop the right file here	Die rechte Datei hier ablegen
+or	oder
+Compare two folders instead	Stattdessen zwei Ordner vergleichen
+(none)	(keine)
+Not chosen yet	Noch nicht gewählt
+Untitled	Ohne Titel
+Changed, not saved yet	Geändert, noch nicht gespeichert
+Copy this change to the right (Alt+Right)	Diese Änderung nach rechts kopieren (Alt+Rechts)
+Copy this change to the left (Alt+Left)	Diese Änderung nach links kopieren (Alt+Links)
+All the changes. Click to go there.	Alle Änderungen. Klicken, um dorthin zu gehen.
+Error message shown: {0}	Error message shown: {0}
+All files	Alle Dateien
+Cancel	Abbrechen
+Compare folders	Ordner vergleichen
+Compare files	Dateien vergleichen
+Compare two files side by side	Zwei Dateien nebeneinander vergleichen
+Settings	Einstellungen
+About	Info
+Open side by side	Nebeneinander öffnen
+Compare the chosen file's two copies line by line (Enter, or double-click)	Die beiden Kopien der gewählten Datei Zeile für Zeile vergleichen (Eingabe oder Doppelklick)
+Copy to left	Nach links kopieren
+Copy the chosen file or folder from the right to the left (Alt+Left)	Die gewählte Datei oder den Ordner von rechts nach links kopieren (Alt+Links)
+Copy to right	Nach rechts kopieren
+Copy the chosen file or folder from the left to the right (Alt+Right)	Die gewählte Datei oder den Ordner von links nach rechts kopieren (Alt+Rechts)
+Previous	Vorheriger
+Go to the previous difference (Alt+Up)	Zum vorherigen Unterschied gehen (Alt+Oben)
+Next	Nächster
+Go to the next difference (Alt+Down)	Zum nächsten Unterschied gehen (Alt+Unten)
+Swap sides	Seiten tauschen
+Put the left folder on the right and the right folder on the left	Den linken Ordner nach rechts und den rechten nach links setzen
+Compare again	Noch einmal vergleichen
+Look at both folders again (F5)	Beide Ordner noch einmal ansehen (F5)
+Save report	Bericht speichern
+Save the comparison as a web page, to read in a browser or send to someone	Den Vergleich als Webseite speichern, um ihn im Browser zu lesen oder jemandem zu schicken
+Hide what's the same	Gleiches ausblenden
+Show left-out files	Ausgelassene Dateien zeigen
+Also compare the files and folders that are usually left out (.git, node_modules, bin, obj… change the list in Settings)	Auch die Dateien und Ordner vergleichen, die meist ausgelassen werden (.git, node_modules, bin, obj… die Liste lässt sich in den Einstellungen ändern)
+Files and folders	Dateien und Ordner
+Drop two folders here	Zwei Ordner hier ablegen
+or choose them one at a time	oder einzeln wählen
+Choose the left folder…	Den linken Ordner wählen…
+Choose the right folder…	Den rechten Ordner wählen…
+Files with the same name are compared by what's inside them. Nothing is changed unless you copy something across.	Dateien mit gleichem Namen werden nach ihrem Inhalt verglichen. Es wird nichts geändert, außer Sie kopieren etwas hinüber.
+Stop	Stopp
+Choose…	Wählen…
+Choose the left folder	Den linken Ordner wählen
+Choose the right folder	Den rechten Ordner wählen
+Drop folders here. To compare two files, use Compare files.	Ordner hier ablegen. Um zwei Dateien zu vergleichen, nutzen Sie Dateien vergleichen.
+Comparing… {0}	Wird verglichen… {0}
+Stopped. Use Compare again to look at the folders again.	Gestoppt. Mit Noch einmal vergleichen sehen Sie die Ordner erneut an.
+Couldn't compare the folders.\n\n{0}	Die Ordner konnten nicht verglichen werden.\n\n{0}
+Choose two folders to compare, or drop them here	Wählen Sie zwei Ordner zum Vergleichen, oder legen Sie sie hier ab
+Now choose the left folder	Wählen Sie jetzt den linken Ordner
+Now choose the right folder	Wählen Sie jetzt den rechten Ordner
+Comparing…	Wird verglichen…
+No more differences below.	Weiter unten keine Unterschiede mehr.
+No more differences above.	Weiter oben keine Unterschiede mehr.
+"{0}" is only on one side. Copy it across, or open it from its folder.	„{0}“ gibt es nur auf einer Seite. Kopieren Sie es hinüber, oder öffnen Sie es aus seinem Ordner.
+Nothing to copy: it's the same on the right already, or isn't on the left.	Nichts zu kopieren: Es ist rechts schon gleich oder links nicht vorhanden.
+Nothing to copy: it's the same on the left already, or isn't on the right.	Nichts zu kopieren: Es ist links schon gleich oder rechts nicht vorhanden.
+Nothing to copy.	Nichts zu kopieren.
+the right	rechts
+the left	links
+Copy "{0}" to {1}?	„{0}“ nach {1} kopieren?
+Copy {0} files to {1}?	{0} Dateien nach {1} kopieren?
+1 file there will be replaced.	1 Datei dort wird ersetzt.
+{0} files there will be replaced.	{0} Dateien dort werden ersetzt.
+The old ones are kept as .bak files next to them.	Die alten werden als .bak-Dateien daneben aufbewahrt.
+The old ones won't be kept (keeping .bak files is turned off in Settings).	Die alten werden nicht aufbewahrt (.bak-Dateien sind in den Einstellungen ausgeschaltet).
+Nothing is deleted on either side.	Auf keiner Seite wird etwas gelöscht.
+…and {0} more	…und {0} weitere
+Some files couldn't be copied:\n\n{0}	Einige Dateien konnten nicht kopiert werden:\n\n{0}
+Copied "{0}" to {1}.	„{0}“ nach {1} kopiert.
+Copied {0} files to {1}.	{0} Dateien nach {1} kopiert.
+Save the report	Den Bericht speichern
+{0} vs {1}.html	{0} vs {1}.html
+Web page	Webseite
+Saved {0}	{0} gespeichert
+Couldn't save "{0}".\n\n{1}	„{0}“ konnte nicht gespeichert werden.\n\n{1}
+Count	Anzahl
+file that differs	abweichende Datei
+files that differ	abweichende Dateien
+Choose two files to compare	Zwei Dateien zum Vergleichen wählen
+Compare two folders: which files are the same, different, or on one side only	Zwei Ordner vergleichen: welche Dateien gleich, anders oder nur auf einer Seite sind
+Go to the previous change (Alt+Up)	Zur vorherigen Änderung gehen (Alt+Oben)
+Go to the next change (Alt+Down)	Zur nächsten Änderung gehen (Alt+Unten)
+Copy the current change from the right file to the left one (Alt+Left)	Die aktuelle Änderung von der rechten in die linke Datei kopieren (Alt+Links)
+Copy the current change from the left file to the right one (Alt+Right)	Die aktuelle Änderung von der linken in die rechte Datei kopieren (Alt+Rechts)
+Undo (Ctrl+Z) in the file you last edited	Rückgängig (Strg+Z) in der zuletzt bearbeiteten Datei
+Redo (Ctrl+Y) in the file you last edited	Wiederholen (Strg+Y) in der zuletzt bearbeiteten Datei
+Options	Optionen
+What to ignore, how to compare, and how changes are shown	Was ignoriert wird, wie verglichen wird und wie Änderungen angezeigt werden
+Put the left file on the right and the right file on the left	Die linke Datei nach rechts und die rechte nach links setzen
+Reload	Neu laden
+Read both files from disk again (F5)	Beide Dateien neu vom Datenträger lesen (F5)
+Export	Exportieren
+Save the differences as a patch file or a web page report	Die Unterschiede als Patch-Datei oder als Webseiten-Bericht speichern
+Added	Hinzugefügt
+Removed	Entfernt
+Changed	Geändert
+Moved	Verschoben
+{0} {1} is available	{0} {1} ist verfügbar
+"{0}" has changes that aren't saved. Throw them away and open another file?	„{0}“ hat ungespeicherte Änderungen. Sie verwerfen und eine andere Datei öffnen?
+"{0}" was changed by another program after it was opened here. Save over those changes?	„{0}“ wurde von einem anderen Programm geändert, nachdem es hier geöffnet wurde. Diese Änderungen überschreiben?
+Some characters can't be saved in {0}, the encoding "{1}" uses. Save it as UTF-8 instead?	Einige Zeichen können in {0} nicht gespeichert werden, weil es die Kodierung „{1}“ nutzt. Stattdessen als UTF-8 speichern?
+Saved {0} (the previous version is in {1}.bak)	{0} gespeichert (die vorherige Version ist in {1}.bak)
+Save the changes to "{0}"?	Die Änderungen an „{0}“ speichern?
+Throw away the unsaved changes to "{0}" and read it from disk again?	Die ungespeicherten Änderungen an „{0}“ verwerfen und die Datei neu vom Datenträger lesen?
+"{0}" was changed by another program and has been read again.	„{0}“ wurde von einem anderen Programm geändert und neu gelesen.
+Couldn't compare: {0}	Konnte nicht vergleichen: {0}
+unknown error	unbekannter Fehler
+Choose two files to compare, or drop them on the two sides	Wählen Sie zwei Dateien zum Vergleichen, oder legen Sie sie auf die beiden Seiten
+Now choose the right file	Wählen Sie jetzt die rechte Datei
+Now choose the left file	Wählen Sie jetzt die linke Datei
+Change {0} of {1}	Änderung {0} von {1}
+{0} to go through	{0} durchzugehen
+Options ({0} on)	Optionen ({0} an)
+changed lines only	nur geänderte Zeilen
+changed words shown	geänderte Wörter gezeigt
+changed characters shown	geänderte Zeichen gezeigt
+moved code found	verschobener Code gefunden
+Now: {0}	Jetzt: {0}
+The files changed since the comparison was shown. Look again, then copy.	Die Dateien haben sich geändert, seit der Vergleich angezeigt wurde. Sehen Sie noch einmal nach und kopieren Sie dann.
+Compared recently	Zuletzt verglichen
+Nothing compared yet	Noch nichts verglichen
+Clear this list	Diese Liste leeren
+Save as a patch file…	Als Patch-Datei speichern…
+A unified diff that turns the left file into the right one (for patch or git apply)	Ein Unified Diff, der die linke Datei in die rechte verwandelt (für patch oder git apply)
+Save as a web page report…	Als Webseiten-Bericht speichern…
+Both files side by side with the changes coloured, to read in a browser or send to someone	Beide Dateien nebeneinander mit farbig markierten Änderungen, zum Lesen im Browser oder zum Verschicken
+The files are exactly the same, so there's nothing to put in a patch.	Die Dateien sind genau gleich, daher gibt es nichts für einen Patch.
+Save the patch	Den Patch speichern
+{0}.patch	{0}.patch
+Patch file	Patch-Datei
+Settings · KUDUDIFF	Einstellungen · KUDUDIFF
+Appearance	Aussehen
+Same as Windows	Wie Windows
+Language	Sprache
+Editor	Editor
+Text size	Textgröße
+Wrap long lines	Lange Zeilen umbrechen
+Show spaces, tabs and line ends	Leerzeichen, Tabs und Zeilenenden zeigen
+Colour code by language (C#, Python, JSON, HTML and more)	Code nach Sprache einfärben (C#, Python, JSON, HTML und mehr)
+Saving	Speichern
+Keep the previous version as a .bak file when saving	Beim Speichern die vorherige Version als .bak-Datei aufbewahren
+Saving "app.cs" first copies the old one to "app.cs.bak" next to it, replacing an older .bak.	Beim Speichern von „app.cs“ wird die alte Datei zuerst nach „app.cs.bak“ daneben kopiert und ersetzt eine ältere .bak.
+Comparing folders	Ordner vergleichen
+Files and folders with these names are left out (* stands for any letters, as in *.log). "Show left-out files" in the folder comparison shows them all.	Dateien und Ordner mit diesen Namen werden ausgelassen (* steht für beliebige Buchstaben, wie in *.log). „Ausgelassene Dateien zeigen“ im Ordnervergleich zeigt sie alle.
+Names to leave out	Auszulassende Namen
+Back to the usual list	Zurück zur üblichen Liste
+Copying a file across keeps the one it replaces as a .bak file, as saving does, when that's turned on above.	Beim Hinüberkopieren einer Datei wird die ersetzte als .bak-Datei aufbewahrt, wie beim Speichern, wenn das oben eingeschaltet ist.
+File Explorer	Datei-Explorer
+Add "Compare with KUDUDIFF" to the right-click menu of files and folders	„Mit KUDUDIFF vergleichen“ zum Rechtsklickmenü von Dateien und Ordnern hinzufügen
+Select two files (or two folders) and right-click, or pick one now and the other later. For your Windows account only; on Windows 11 it's under "Show more options".	Wählen Sie zwei Dateien (oder zwei Ordner) und klicken Sie mit der rechten Maustaste, oder wählen Sie jetzt eine und die andere später. Nur für Ihr Windows-Konto; unter Windows 11 steht es unter „Weitere Optionen anzeigen“.
+Updates	Updates
+Check for a new KUDUDIFF version when it starts	Beim Start nach einer neuen KUDUDIFF-Version suchen
+Only asks GitHub for the latest version number. Nothing is downloaded without asking.	Fragt GitHub nur nach der neuesten Versionsnummer. Ohne Nachfrage wird nichts heruntergeladen.
+About KUDUDIFF	Über KUDUDIFF
+Close	Schließen
+Comparison options	Vergleichsoptionen
+These apply to the comparison on screen and the web page report, and are remembered for next time. A patch always compares exactly.	Diese gelten für den Vergleich auf dem Bildschirm und den Webseiten-Bericht und werden fürs nächste Mal gemerkt. Ein Patch vergleicht immer genau.
+Spaces	Leerzeichen
+Compare all spaces	Alle Leerzeichen vergleichen
+Every space and tab counts	Jedes Leerzeichen und jeder Tab zählt
+Ignore at line ends	Am Zeilenende ignorieren
+Spaces and tabs at the start and end of lines don't count	Leerzeichen und Tabs am Anfang und Ende von Zeilen zählen nicht
+Ignore amount	Anzahl ignorieren
+"a  b" and "a b" are the same, and spaces at line ends don't count	„a  b“ und „a b“ sind gleich, und Leerzeichen am Zeilenende zählen nicht
+Ignore all	Alle ignorieren
+Spaces and tabs don't count at all: "a b" and "ab" are the same	Leerzeichen und Tabs zählen gar nicht: „a b“ und „ab“ sind gleich
+Also ignore	Außerdem ignorieren
+Upper and lower case ("Name" and "name" are the same)	Groß- und Kleinschreibung („Name“ und „name“ sind gleich)
+Blank lines (added or removed empty lines don't count)	Leerzeilen (hinzugefügte oder entfernte leere Zeilen zählen nicht)
+Line endings (Windows CRLF and Unix LF are the same)	Zeilenenden (Windows CRLF und Unix LF sind gleich)
+Text matching these patterns (regular expressions, one per line):	Text, der zu diesen Mustern passt (reguläre Ausdrücke, einer pro Zeile):
+Ignore patterns	Ignorier-Muster
+Changes inside lines	Änderungen innerhalb von Zeilen
+Show changed words	Geänderte Wörter zeigen
+Within changed lines, the words that differ are marked	In geänderten Zeilen werden die abweichenden Wörter markiert
+Show changed characters	Geänderte Zeichen zeigen
+Within changed lines, the exact characters that differ are marked	In geänderten Zeilen werden genau die abweichenden Zeichen markiert
+Lines only	Nur Zeilen
+Only whole lines are marked	Nur ganze Zeilen werden markiert
+Find code that was moved (blocks of 3 or more lines that appear elsewhere)	Verschobenen Code finden (Blöcke von 3 oder mehr Zeilen, die anderswo auftauchen)
+Method	Methode
+Standard	Standard
+The smallest set of changes (the Myers method, as in diff and git)	Die kleinste Menge an Änderungen (die Myers-Methode, wie in diff und git)
+Patience	Geduldig
+Lines up unique lines first, which keeps functions and blocks together in code (as git diff --patience)	Ordnet zuerst eindeutige Zeilen zu, wodurch Funktionen und Blöcke im Code zusammenbleiben (wie git diff --patience)
+Reset	Zurücksetzen
+Back to the standard options	Zurück zu den Standardoptionen
+Apply	Übernehmen
+Options · KUDUDIFF	Optionen · KUDUDIFF
+These patterns aren't valid:\n{0}	Diese Muster sind nicht gültig:\n{0}
+KUDUDIFF	KUDUDIFF
+Version {0} · Compare two files, see what changed	Version {0} · Zwei Dateien vergleichen und sehen, was sich geändert hat
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	Lizenz
+MIT · free and open source	MIT · frei und quelloffen
+View	Ansehen
+Source code	Quellcode
+Comparing	Wird verglichen
+Its own engine: the Myers and patience methods, word and character changes, moved code	Eigene Engine: die Myers- und die Geduldig-Methode, Wort- und Zeichenänderungen, verschobener Code
+AvalonEdit (MIT licence)	AvalonEdit (MIT-Lizenz)
+Third-party	Drittanbieter
+Third-party notices	Hinweise zu Drittanbietern
+KUDUDIFF works on your computer only. Files are changed only when you save, and saving keeps the previous version as a .bak file unless you turn that off.	KUDUDIFF arbeitet nur auf Ihrem Computer. Dateien werden nur geändert, wenn Sie speichern, und beim Speichern wird die vorherige Version als .bak-Datei aufbewahrt, außer Sie schalten das aus.
+Check for updates	Nach Updates suchen
+Couldn't find any published version yet.	Es wurde noch keine veröffentlichte Version gefunden.
+KUDUDIFF {0} is available. Open the download page?	KUDUDIFF {0} ist verfügbar. Die Download-Seite öffnen?
+You have the latest version.	Sie haben die neueste Version.
+Couldn't check for updates. Check your internet connection and try again.	Konnte nicht nach Updates suchen. Prüfen Sie Ihre Internetverbindung und versuchen Sie es noch einmal.
+{0} ran into a problem it couldn't get past, and has to close.	{0} ist auf ein Problem gestoßen, das es nicht lösen konnte, und muss sich schließen.
+Java	Java
+Json	Json
+Patch	Patch
+Python	Python
+Batch	Batch
+Bash	Bash
+{0} file	{0} Datei
+{0} files	{0} Dateien
+{0} file that differs	{0} abweichende Datei
+{0} files that differ	{0} abweichende Dateien
+Word document	Word-Dokument
+Excel workbook	Excel-Arbeitsmappe
+PowerPoint presentation	PowerPoint-Präsentation
+Text document	Textdokument
+Spreadsheet	Tabelle
+Presentation	Präsentation
+"{0}" couldn't be read: it isn't a whole {1} file (it may be damaged, or locked with a password).	„{0}“ konnte nicht gelesen werden: Es ist keine vollständige {1}-Datei (vielleicht beschädigt oder mit einem Passwort gesperrt).
+There's no text in this Word document.	In diesem Word-Dokument steht kein Text.
+Headers	Kopfzeilen
+Footers	Fußzeilen
+Footnotes	Fußnoten
+Endnotes	Endnoten
+There are no sheets in this Excel workbook.	In dieser Excel-Arbeitsmappe gibt es keine Tabellenblätter.
+Sheet:	Blatt:
+There are no slides in this PowerPoint presentation.	In dieser PowerPoint-Präsentation gibt es keine Folien.
+Slide {0}	Folie {0}
+Notes:	Notizen:
+There's no content in this file.	In dieser Datei ist kein Inhalt.
+Page {0}	Seite {0}
+"{0}" has no text in it, probably a scan. (KUDUCK can turn a scan into a PDF with text, which can then be compared.)	In „{0}“ steht kein Text, wahrscheinlich ist es ein Scan. (KUDUCK kann aus einem Scan ein PDF mit Text machen, das sich dann vergleichen lässt.)
+"{0}" is locked with a password, so its text can't be read.	„{0}“ ist mit einem Passwort gesperrt, daher kann sein Text nicht gelesen werden.
+"{0}" couldn't be read: it isn't a whole PDF file (it may be damaged).	„{0}“ konnte nicht gelesen werden: Es ist keine vollständige PDF-Datei (vielleicht beschädigt).
+"{0}" is an older Word, Excel or PowerPoint file (from before 2007), which KUDUDIFF can't read. Open it in Office and save it in the newer kind (.docx, .xlsx or .pptx), then compare that.	„{0}“ ist eine ältere Word-, Excel- oder PowerPoint-Datei (von vor 2007), die KUDUDIFF nicht lesen kann. Öffnen Sie sie in Office, speichern Sie sie im neueren Format (.docx, .xlsx oder .pptx) und vergleichen Sie dann diese.
+A Word, Excel, PowerPoint or PDF file is only shown as text, never saved.	Eine Word-, Excel-, PowerPoint- oder PDF-Datei wird nur als Text gezeigt und nie gespeichert.
+{0}, shown as text · look only	{0}, als Text gezeigt · nur ansehen
+"{0}" is a {1} shown as text: it can be looked at, not changed.	„{0}“ ist ein(e) {1}, als Text gezeigt: Es lässt sich ansehen, aber nicht ändern.
+Word, Excel, PowerPoint and PDF files	Word-, Excel-, PowerPoint- und PDF-Dateien
+They're compared as text, and can be looked at but not changed.	Sie werden als Text verglichen und lassen sich ansehen, aber nicht ändern.
+Excel: compare formulas too (each formula is shown after the cell's value)	Excel: auch Formeln vergleichen (jede Formel steht nach dem Wert der Zelle)

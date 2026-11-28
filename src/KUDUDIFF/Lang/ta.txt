@@ -1,0 +1,358 @@
+Only the first two folders are compared.	முதல் இரண்டு கோப்புறைகள் மட்டுமே ஒப்பிடப்படும்.
+Only the first two files are compared.	முதல் இரண்டு கோப்புகள் மட்டுமே ஒப்பிடப்படும்.
+{0} files were chosen; the first two are compared.	{0} கோப்புகள் தேர்ந்தெடுக்கப்பட்டன; முதல் இரண்டும் ஒப்பிடப்படும்.
+Now choose the second file: right-click it → Compare with KUDUDIFF, drop it on the right, or use Open.	இப்போது இரண்டாவது கோப்பைத் தேர்ந்தெடுக்கவும்: அதன் மீது வலது கிளிக் → KUDUDIFF மூலம் ஒப்பிடு, வலப்புறம் இழுத்து விடுங்கள், அல்லது திற பயன்படுத்துங்கள்.
+{0} folders were chosen; the first two are compared.	{0} கோப்புறைகள் தேர்ந்தெடுக்கப்பட்டன; முதல் இரண்டும் ஒப்பிடப்படும்.
+Now choose the second folder: right-click it → Compare with KUDUDIFF, drop it here, or use Choose.	இப்போது இரண்டாவது கோப்புறையைத் தேர்ந்தெடுக்கவும்: அதன் மீது வலது கிளிக் → KUDUDIFF மூலம் ஒப்பிடு, இங்கே இழுத்து விடுங்கள், அல்லது தேர்ந்தெடு பயன்படுத்துங்கள்.
+timeout	timeout
+Something went wrong:\n\n{0}	ஏதோ தவறு நடந்துவிட்டது:\n\n{0}
+Azeem Bukhari	Azeem Bukhari
+less than a second	ஒரு வினாடிக்கும் குறைவு
+{0} h {1} min	{0} ம {1} நிமி
+{0} min {1} s	{0} நிமி {1} வி
+{0} L{1}+{2} R{3}+{4}	{0} L{1}+{2} R{3}+{4}
+Move L{0} -> R{1} ({2})	Move L{0} -> R{1} ({2})
+No differences (with the ignore options on)	வேறுபாடுகள் இல்லை (புறக்கணிப்பு விருப்பங்கள் இயக்கத்தில்)
+The files are identical	கோப்புகள் ஒரே மாதிரியானவை
+1 change	1 மாற்றம்
+{0} changes	{0} மாற்றங்கள்
+{0} added, {1} removed	{0} சேர்க்கப்பட்டன, {1} அகற்றப்பட்டன
+1 moved block	1 நகர்த்தப்பட்ட தொகுதி
+{0} moved blocks	{0} நகர்த்தப்பட்ட தொகுதிகள்
+\\ No newline at end of file	\\ No newline at end of file
+chg l	chg l
+del	del
+chg r	chg r
+ins	ins
+mid	mid
+patience comparison	patience ஒப்பீடு
+standard comparison	வழக்கமான ஒப்பீடு
+spaces at line ends ignored	வரி இறுதியிலுள்ள இடைவெளிகள் புறக்கணிக்கப்பட்டன
+amount of spaces ignored	இடைவெளிகளின் எண்ணிக்கை புறக்கணிக்கப்பட்டது
+all spaces ignored	அனைத்து இடைவெளிகளும் புறக்கணிக்கப்பட்டன
+case ignored	பெரிய/சிறிய எழுத்து புறக்கணிக்கப்பட்டது
+blank lines ignored	வெற்று வரிகள் புறக்கணிக்கப்பட்டன
+line endings compared	வரி முடிவுகள் ஒப்பிடப்பட்டன
+1 ignore pattern	1 புறக்கணிப்பு வடிவம்
+{0} ignore patterns	{0} புறக்கணிப்பு வடிவங்கள்
+The folder "{0}" isn't there.	"{0}" கோப்புறை இல்லை.
+Both sides are the same folder.	இரு பக்கங்களும் ஒரே கோப்புறை.
+One folder is inside the other, so they can't be compared.	ஒரு கோப்புறை மற்றொன்றுக்குள் உள்ளது, எனவே ஒப்பிட முடியாது.
+Both folders are empty	இரண்டு கோப்புறைகளும் காலியாக உள்ளன
+The folders are the same: {0}	கோப்புறைகள் ஒன்றே: {0}
+{0} different	{0} வேறுபட்டவை
+{0} only on the left	{0} இடப்புறம் மட்டும்
+{0} only on the right	{0} வலப்புறம் மட்டும்
+{0} couldn't be read	{0} படிக்க முடியவில்லை
+{0} the same	{0} ஒன்றே
+Files: {0}	கோப்புகள்: {0}
+Same	ஒரே மாதிரி
+Different	வேறுபட்டது
+Only on the left	இடப்புறம் மட்டும்
+Only on the right	வலப்புறம் மட்டும்
+Couldn't be read	படிக்க முடியவில்லை
+{0}.tmp	{0}.tmp
+{0}.old	{0}.old
+{0}.bak	{0}.bak
+{0} left out	{0} விடப்பட்டன
+files that are the same aren't listed	ஒன்றான கோப்புகள் பட்டியலிடப்படவில்லை
+Name	பெயர்
+What	என்ன
+Left size	இட அளவு
+Left changed	இடம் மாற்றப்பட்டது
+Right size	வல அளவு
+Right changed	வலம் மாற்றப்பட்டது
+dir	dir
+px" title="	px" title="
+Made with {0} on {1}	{1} அன்று {0} மூலம் உருவாக்கப்பட்டது
+user	user
+KUDUDIFF hub	KUDUDIFF hub
+Theme	தோற்றம்
+Algorithm	Algorithm
+Whitespace	Whitespace
+Inline	Inline
+Recent	சமீபத்தியவை
+Compare with KUDUDIFF	KUDUDIFF மூலம் ஒப்பிடு
+Player	Player
+"{0}" --pick "%1"	"{0}" --pick "%1"
+UTF-8 with BOM	UTF-8 with BOM
+UTF-16 BE	UTF-16 BE
+UTF-16 LE	UTF-16 LE
+The file wasn't found: {0}	கோப்பு கிடைக்கவில்லை: {0}
+"{0}" is too big to compare ({1} MB; the limit is {2} MB).	"{0}" ஒப்பிட மிகப் பெரியது ({1} MB; வரம்பு {2} MB).
+This looks like a binary file, not text. KUDUDIFF compares text and code files.	இது உரை அல்ல, binary கோப்பு போலத் தெரிகிறது. KUDUDIFF உரை மற்றும் குறியீட்டுக் கோப்புகளை ஒப்பிடும்.
+The file has no name yet.	கோப்புக்கு இன்னும் பெயர் இல்லை.
+"{0}" is read-only.	"{0}" படிக்க மட்டும்.
+Windows (CRLF)	Windows (CRLF)
+Unix (LF)	Unix (LF)
+Old Mac (CR)	Old Mac (CR)
+Mixed line endings	கலந்த வரி முடிவுகள்
+One line	ஒரு வரி
+Missing theme resource {0}	Missing theme resource {0}
+Light	வெளிர்
+Styles	Styles
+Dark	இருண்ட
+Application	Application
+Consolas, Cascadia Mono, Courier New	Consolas, Cascadia Mono, Courier New
+Left file	இடக் கோப்பு
+Right file	வலக் கோப்பு
+Open…	திற…
+Choose the left file	இடக் கோப்பைத் தேர்ந்தெடு
+Choose the right file	வலக் கோப்பைத் தேர்ந்தெடு
+Save	சேமி
+Save this file (Ctrl+S)	இந்தக் கோப்பைச் சேமி (Ctrl+S)
+Open a file…	ஒரு கோப்பைத் திற…
+Drop the left file here	இடக் கோப்பை இங்கே இழுத்து விடுங்கள்
+Drop the right file here	வலக் கோப்பை இங்கே இழுத்து விடுங்கள்
+or	அல்லது
+Compare two folders instead	அதற்குப் பதிலாக இரண்டு கோப்புறைகளை ஒப்பிடு
+(none)	(எதுவுமில்லை)
+Not chosen yet	இன்னும் தேர்ந்தெடுக்கப்படவில்லை
+Untitled	பெயரிடப்படாதது
+Changed, not saved yet	மாற்றப்பட்டது, இன்னும் சேமிக்கப்படவில்லை
+Copy this change to the right (Alt+Right)	இந்த மாற்றத்தை வலப்புறம் நகலெடு (Alt+Right)
+Copy this change to the left (Alt+Left)	இந்த மாற்றத்தை இடப்புறம் நகலெடு (Alt+Left)
+All the changes. Click to go there.	அனைத்து மாற்றங்களும். அங்கே செல்லக் கிளிக் செய்யவும்.
+Error message shown: {0}	Error message shown: {0}
+All files	அனைத்துக் கோப்புகளும்
+Cancel	ரத்துசெய்
+Compare folders	கோப்புறைகளை ஒப்பிடு
+Compare files	கோப்புகளை ஒப்பிடு
+Compare two files side by side	இரண்டு கோப்புகளை அருகருகே ஒப்பிடு
+Settings	அமைப்புகள்
+About	பற்றி
+Open side by side	அருகருகே திற
+Compare the chosen file's two copies line by line (Enter, or double-click)	தேர்ந்தெடுத்த கோப்பின் இரண்டு நகல்களையும் வரி வரியாக ஒப்பிடு (Enter, அல்லது இருமுறை கிளிக்)
+Copy to left	இடப்புறம் நகலெடு
+Copy the chosen file or folder from the right to the left (Alt+Left)	தேர்ந்தெடுத்த கோப்பையோ கோப்புறையையோ வலத்திலிருந்து இடத்துக்கு நகலெடு (Alt+Left)
+Copy to right	வலப்புறம் நகலெடு
+Copy the chosen file or folder from the left to the right (Alt+Right)	தேர்ந்தெடுத்த கோப்பையோ கோப்புறையையோ இடத்திலிருந்து வலத்துக்கு நகலெடு (Alt+Right)
+Previous	முந்தையது
+Go to the previous difference (Alt+Up)	முந்தைய வேறுபாட்டுக்குச் செல் (Alt+Up)
+Next	அடுத்தது
+Go to the next difference (Alt+Down)	அடுத்த வேறுபாட்டுக்குச் செல் (Alt+Down)
+Swap sides	பக்கங்களை இடமாற்று
+Put the left folder on the right and the right folder on the left	இடக் கோப்புறையை வலப்புறமும் வலக் கோப்புறையை இடப்புறமும் வை
+Compare again	மீண்டும் ஒப்பிடு
+Look at both folders again (F5)	இரண்டு கோப்புறைகளையும் மீண்டும் பார் (F5)
+Save report	அறிக்கையைச் சேமி
+Save the comparison as a web page, to read in a browser or send to someone	உலாவியில் படிக்க அல்லது யாருக்காவது அனுப்ப ஒப்பீட்டை வலைப்பக்கமாகச் சேமி
+Hide what's the same	ஒன்றானவற்றை மறை
+Show left-out files	விடப்பட்ட கோப்புகளைக் காட்டு
+Also compare the files and folders that are usually left out (.git, node_modules, bin, obj… change the list in Settings)	வழக்கமாக விடப்படும் கோப்புகளையும் கோப்புறைகளையும் ஒப்பிடு (.git, node_modules, bin, obj… பட்டியலை அமைப்புகளில் மாற்றலாம்)
+Files and folders	கோப்புகளும் கோப்புறைகளும்
+Drop two folders here	இரண்டு கோப்புறைகளை இங்கே இழுத்து விடுங்கள்
+or choose them one at a time	அல்லது ஒவ்வொன்றாகத் தேர்ந்தெடுங்கள்
+Choose the left folder…	இடக் கோப்புறையைத் தேர்ந்தெடு…
+Choose the right folder…	வலக் கோப்புறையைத் தேர்ந்தெடு…
+Files with the same name are compared by what's inside them. Nothing is changed unless you copy something across.	ஒரே பெயருள்ள கோப்புகள் அவற்றின் உள்ளடக்கத்தால் ஒப்பிடப்படும். நீங்கள் எதையாவது மறுபக்கம் நகலெடுக்காதவரை எதுவும் மாற்றப்படாது.
+Stop	நிறுத்து
+Choose…	தேர்ந்தெடு…
+Choose the left folder	இடக் கோப்புறையைத் தேர்ந்தெடு
+Choose the right folder	வலக் கோப்புறையைத் தேர்ந்தெடு
+Drop folders here. To compare two files, use Compare files.	கோப்புறைகளை இங்கே இழுத்து விடுங்கள். இரண்டு கோப்புகளை ஒப்பிட, கோப்புகளை ஒப்பிடு பயன்படுத்துங்கள்.
+Comparing… {0}	ஒப்பிடுகிறது… {0}
+Stopped. Use Compare again to look at the folders again.	நிறுத்தப்பட்டது. கோப்புறைகளை மீண்டும் பார்க்க மீண்டும் ஒப்பிடு பயன்படுத்துங்கள்.
+Couldn't compare the folders.\n\n{0}	கோப்புறைகளை ஒப்பிட முடியவில்லை.\n\n{0}
+Choose two folders to compare, or drop them here	ஒப்பிட இரண்டு கோப்புறைகளைத் தேர்ந்தெடுங்கள், அல்லது இங்கே இழுத்து விடுங்கள்
+Now choose the left folder	இப்போது இடக் கோப்புறையைத் தேர்ந்தெடுக்கவும்
+Now choose the right folder	இப்போது வலக் கோப்புறையைத் தேர்ந்தெடுக்கவும்
+Comparing…	ஒப்பிடுகிறது…
+No more differences below.	கீழே இனி வேறுபாடுகள் இல்லை.
+No more differences above.	மேலே இனி வேறுபாடுகள் இல்லை.
+"{0}" is only on one side. Copy it across, or open it from its folder.	"{0}" ஒரு பக்கத்தில் மட்டுமே உள்ளது. அதை மறுபக்கம் நகலெடுங்கள், அல்லது அதன் கோப்புறையிலிருந்து திறங்கள்.
+Nothing to copy: it's the same on the right already, or isn't on the left.	நகலெடுக்க எதுவுமில்லை: வலப்புறம் ஏற்கனவே ஒன்றாக உள்ளது, அல்லது இடப்புறம் இல்லை.
+Nothing to copy: it's the same on the left already, or isn't on the right.	நகலெடுக்க எதுவுமில்லை: இடப்புறம் ஏற்கனவே ஒன்றாக உள்ளது, அல்லது வலப்புறம் இல்லை.
+Nothing to copy.	நகலெடுக்க எதுவுமில்லை.
+the right	வலப்புறம்
+the left	இடப்புறம்
+Copy "{0}" to {1}?	"{0}"-ஐ {1} நகலெடுக்கவா?
+Copy {0} files to {1}?	{0} கோப்புகளை {1} நகலெடுக்கவா?
+1 file there will be replaced.	அங்குள்ள 1 கோப்பு மாற்றப்படும்.
+{0} files there will be replaced.	அங்குள்ள {0} கோப்புகள் மாற்றப்படும்.
+The old ones are kept as .bak files next to them.	பழையவை அருகில் .bak கோப்புகளாக வைக்கப்படும்.
+The old ones won't be kept (keeping .bak files is turned off in Settings).	பழையவை வைக்கப்படாது (.bak கோப்புகளை வைப்பது அமைப்புகளில் அணைக்கப்பட்டுள்ளது).
+Nothing is deleted on either side.	எந்தப் பக்கத்திலும் எதுவும் நீக்கப்படாது.
+…and {0} more	…மற்றும் இன்னும் {0}
+Some files couldn't be copied:\n\n{0}	சில கோப்புகளை நகலெடுக்க முடியவில்லை:\n\n{0}
+Copied "{0}" to {1}.	"{0}" {1} நகலெடுக்கப்பட்டது.
+Copied {0} files to {1}.	{0} கோப்புகள் {1} நகலெடுக்கப்பட்டன.
+Save the report	அறிக்கையைச் சேமி
+{0} vs {1}.html	{0} vs {1}.html
+Web page	வலைப்பக்கம்
+Saved {0}	{0} சேமிக்கப்பட்டது
+Couldn't save "{0}".\n\n{1}	"{0}"-ஐச் சேமிக்க முடியவில்லை.\n\n{1}
+Count	எண்ணிக்கை
+file that differs	வேறுபடும் கோப்பு
+files that differ	வேறுபடும் கோப்புகள்
+Choose two files to compare	ஒப்பிட இரண்டு கோப்புகளைத் தேர்ந்தெடு
+Compare two folders: which files are the same, different, or on one side only	இரண்டு கோப்புறைகளை ஒப்பிடு: எந்தக் கோப்புகள் ஒன்றானவை, வேறுபட்டவை, அல்லது ஒரு பக்கத்தில் மட்டும் உள்ளவை
+Go to the previous change (Alt+Up)	முந்தைய மாற்றத்துக்குச் செல் (Alt+Up)
+Go to the next change (Alt+Down)	அடுத்த மாற்றத்துக்குச் செல் (Alt+Down)
+Copy the current change from the right file to the left one (Alt+Left)	தற்போதைய மாற்றத்தை வலக் கோப்பிலிருந்து இடக் கோப்புக்கு நகலெடு (Alt+Left)
+Copy the current change from the left file to the right one (Alt+Right)	தற்போதைய மாற்றத்தை இடக் கோப்பிலிருந்து வலக் கோப்புக்கு நகலெடு (Alt+Right)
+Undo (Ctrl+Z) in the file you last edited	கடைசியாகத் திருத்திய கோப்பில் செயல்தவிர் (Ctrl+Z)
+Redo (Ctrl+Y) in the file you last edited	கடைசியாகத் திருத்திய கோப்பில் மீண்டும் செய் (Ctrl+Y)
+Options	விருப்பங்கள்
+What to ignore, how to compare, and how changes are shown	எதைப் புறக்கணிப்பது, எப்படி ஒப்பிடுவது, மாற்றங்கள் எப்படிக் காட்டப்படும்
+Put the left file on the right and the right file on the left	இடக் கோப்பை வலப்புறமும் வலக் கோப்பை இடப்புறமும் வை
+Reload	மீண்டும் ஏற்று
+Read both files from disk again (F5)	இரண்டு கோப்புகளையும் வட்டிலிருந்து மீண்டும் படி (F5)
+Export	ஏற்றுமதி செய்
+Save the differences as a patch file or a web page report	வேறுபாடுகளை patch கோப்பாக அல்லது வலைப்பக்க அறிக்கையாகச் சேமி
+Added	சேர்க்கப்பட்டது
+Removed	அகற்றப்பட்டது
+Changed	மாற்றப்பட்டது
+Moved	நகர்த்தப்பட்டது
+{0} {1} is available	{0} {1} கிடைக்கிறது
+"{0}" has changes that aren't saved. Throw them away and open another file?	"{0}"-இல் சேமிக்காத மாற்றங்கள் உள்ளன. அவற்றைக் கைவிட்டு வேறு கோப்பைத் திறக்கவா?
+"{0}" was changed by another program after it was opened here. Save over those changes?	இங்கே திறக்கப்பட்ட பிறகு "{0}" மற்றொரு நிரலால் மாற்றப்பட்டது. அந்த மாற்றங்களின் மேல் சேமிக்கவா?
+Some characters can't be saved in {0}, the encoding "{1}" uses. Save it as UTF-8 instead?	{0} பயன்படுத்தும் "{1}" குறியாக்கத்தில் சில எழுத்துகளைச் சேமிக்க முடியாது. அதற்குப் பதிலாக UTF-8 ஆகச் சேமிக்கவா?
+Saved {0} (the previous version is in {1}.bak)	{0} சேமிக்கப்பட்டது (முந்தைய பதிப்பு {1}.bak-இல் உள்ளது)
+Save the changes to "{0}"?	"{0}"-இல் செய்த மாற்றங்களைச் சேமிக்கவா?
+Throw away the unsaved changes to "{0}" and read it from disk again?	"{0}"-இல் சேமிக்காத மாற்றங்களைக் கைவிட்டு வட்டிலிருந்து மீண்டும் படிக்கவா?
+"{0}" was changed by another program and has been read again.	"{0}" மற்றொரு நிரலால் மாற்றப்பட்டது, மீண்டும் படிக்கப்பட்டது.
+Couldn't compare: {0}	ஒப்பிட முடியவில்லை: {0}
+unknown error	தெரியாத பிழை
+Choose two files to compare, or drop them on the two sides	ஒப்பிட இரண்டு கோப்புகளைத் தேர்ந்தெடுங்கள், அல்லது இரு பக்கங்களிலும் இழுத்து விடுங்கள்
+Now choose the right file	இப்போது வலக் கோப்பைத் தேர்ந்தெடுக்கவும்
+Now choose the left file	இப்போது இடக் கோப்பைத் தேர்ந்தெடுக்கவும்
+Change {0} of {1}	{1}-இல் மாற்றம் {0}
+{0} to go through	பார்க்க வேண்டியவை {0}
+Options ({0} on)	விருப்பங்கள் ({0} இயக்கத்தில்)
+changed lines only	மாறிய வரிகள் மட்டும்
+changed words shown	மாறிய சொற்கள் காட்டப்படும்
+changed characters shown	மாறிய எழுத்துகள் காட்டப்படும்
+moved code found	நகர்த்தப்பட்ட குறியீடு கண்டுபிடிக்கப்படும்
+Now: {0}	இப்போது: {0}
+The files changed since the comparison was shown. Look again, then copy.	ஒப்பீடு காட்டப்பட்ட பிறகு கோப்புகள் மாறின. மீண்டும் பார்த்து, பின்னர் நகலெடுக்கவும்.
+Compared recently	சமீபத்தில் ஒப்பிட்டவை
+Nothing compared yet	இதுவரை எதுவும் ஒப்பிடப்படவில்லை
+Clear this list	இந்தப் பட்டியலை அழி
+Save as a patch file…	patch கோப்பாகச் சேமி…
+A unified diff that turns the left file into the right one (for patch or git apply)	இடக் கோப்பை வலக் கோப்பாக மாற்றும் unified diff (patch அல்லது git apply-க்கு)
+Save as a web page report…	வலைப்பக்க அறிக்கையாகச் சேமி…
+Both files side by side with the changes coloured, to read in a browser or send to someone	மாற்றங்கள் வண்ணமிடப்பட்டு இரண்டு கோப்புகளும் அருகருகே; உலாவியில் படிக்க அல்லது யாருக்காவது அனுப்ப
+The files are exactly the same, so there's nothing to put in a patch.	கோப்புகள் முற்றிலும் ஒன்றே, எனவே patch-இல் வைக்க எதுவுமில்லை.
+Save the patch	patch-ஐச் சேமி
+{0}.patch	{0}.patch
+Patch file	Patch கோப்பு
+Settings · KUDUDIFF	அமைப்புகள் · KUDUDIFF
+Appearance	தோற்றம்
+Same as Windows	Windows போலவே
+Language	மொழி
+Editor	திருத்தி
+Text size	உரை அளவு
+Wrap long lines	நீண்ட வரிகளை மடக்கு
+Show spaces, tabs and line ends	இடைவெளிகள், tab-கள், வரி முடிவுகளைக் காட்டு
+Colour code by language (C#, Python, JSON, HTML and more)	மொழிக்கேற்பக் குறியீட்டுக்கு வண்ணமிடு (C#, Python, JSON, HTML மற்றும் பல)
+Saving	சேமித்தல்
+Keep the previous version as a .bak file when saving	சேமிக்கும்போது முந்தைய பதிப்பை .bak கோப்பாக வை
+Saving "app.cs" first copies the old one to "app.cs.bak" next to it, replacing an older .bak.	"app.cs"-ஐச் சேமிக்கும்போது முதலில் பழையது அருகிலுள்ள "app.cs.bak"-க்கு நகலெடுக்கப்படும், பழைய .bak-ஐ மாற்றும்.
+Comparing folders	கோப்புறைகளை ஒப்பிடுதல்
+Files and folders with these names are left out (* stands for any letters, as in *.log). "Show left-out files" in the folder comparison shows them all.	இந்தப் பெயர்களுடைய கோப்புகளும் கோப்புறைகளும் விடப்படும் (* எந்த எழுத்துகளையும் குறிக்கும், *.log போல). கோப்புறை ஒப்பீட்டில் "விடப்பட்ட கோப்புகளைக் காட்டு" அனைத்தையும் காட்டும்.
+Names to leave out	விட வேண்டிய பெயர்கள்
+Back to the usual list	வழக்கமான பட்டியலுக்குத் திரும்பு
+Copying a file across keeps the one it replaces as a .bak file, as saving does, when that's turned on above.	மேலே அது இயக்கப்பட்டிருந்தால், சேமிப்பதுபோலவே, ஒரு கோப்பை மறுபக்கம் நகலெடுக்கும்போது அது மாற்றும் கோப்பு .bak கோப்பாக வைக்கப்படும்.
+File Explorer	File Explorer
+Add "Compare with KUDUDIFF" to the right-click menu of files and folders	கோப்புகள் மற்றும் கோப்புறைகளின் வலது கிளிக் மெனுவில் "KUDUDIFF மூலம் ஒப்பிடு" சேர்
+Select two files (or two folders) and right-click, or pick one now and the other later. For your Windows account only; on Windows 11 it's under "Show more options".	இரண்டு கோப்புகளை (அல்லது இரண்டு கோப்புறைகளை) தேர்ந்தெடுத்து வலது கிளிக் செய்யுங்கள், அல்லது இப்போது ஒன்றையும் பின்னர் மற்றொன்றையும் தேர்ந்தெடுங்கள். உங்கள் Windows கணக்குக்கு மட்டும்; Windows 11-இல் "மேலும் விருப்பங்களைக் காட்டு" கீழ் இருக்கும்.
+Updates	புதுப்பிப்புகள்
+Check for a new KUDUDIFF version when it starts	தொடங்கும்போது புதிய KUDUDIFF பதிப்பைச் சரிபார்
+Only asks GitHub for the latest version number. Nothing is downloaded without asking.	சமீபத்திய பதிப்பு எண்ணை மட்டுமே GitHub-இடம் கேட்கிறது. கேட்காமல் எதுவும் பதிவிறக்கப்படாது.
+About KUDUDIFF	KUDUDIFF பற்றி
+Close	மூடு
+Comparison options	ஒப்பீட்டு விருப்பங்கள்
+These apply to the comparison on screen and the web page report, and are remembered for next time. A patch always compares exactly.	இவை திரையிலுள்ள ஒப்பீட்டுக்கும் வலைப்பக்க அறிக்கைக்கும் பொருந்தும், அடுத்த முறைக்கு நினைவில் வைக்கப்படும். patch எப்போதும் சரியாக ஒப்பிடும்.
+Spaces	இடைவெளிகள்
+Compare all spaces	அனைத்து இடைவெளிகளையும் ஒப்பிடு
+Every space and tab counts	ஒவ்வொரு இடைவெளியும் tab-உம் கணக்கில் வரும்
+Ignore at line ends	வரி முடிவில் புறக்கணி
+Spaces and tabs at the start and end of lines don't count	வரிகளின் தொடக்கத்திலும் முடிவிலும் உள்ள இடைவெளிகளும் tab-களும் கணக்கில் வராது
+Ignore amount	எண்ணிக்கையைப் புறக்கணி
+"a  b" and "a b" are the same, and spaces at line ends don't count	"a  b", "a b" ஒன்றே; வரி முடிவிலுள்ள இடைவெளிகள் கணக்கில் வராது
+Ignore all	அனைத்தையும் புறக்கணி
+Spaces and tabs don't count at all: "a b" and "ab" are the same	இடைவெளிகளும் tab-களும் கணக்கிலேயே வராது: "a b", "ab" ஒன்றே
+Also ignore	இவற்றையும் புறக்கணி
+Upper and lower case ("Name" and "name" are the same)	பெரிய, சிறிய எழுத்துகள் ("Name", "name" ஒன்றே)
+Blank lines (added or removed empty lines don't count)	வெற்று வரிகள் (சேர்க்கப்பட்ட அல்லது அகற்றப்பட்ட காலி வரிகள் கணக்கில் வராது)
+Line endings (Windows CRLF and Unix LF are the same)	வரி முடிவுகள் (Windows CRLF, Unix LF ஒன்றே)
+Text matching these patterns (regular expressions, one per line):	இந்த வடிவங்களுக்குப் பொருந்தும் உரை (regular expressions, ஒரு வரிக்கு ஒன்று):
+Ignore patterns	புறக்கணிப்பு வடிவங்கள்
+Changes inside lines	வரிகளுக்குள் உள்ள மாற்றங்கள்
+Show changed words	மாறிய சொற்களைக் காட்டு
+Within changed lines, the words that differ are marked	மாறிய வரிகளுக்குள், வேறுபடும் சொற்கள் குறிக்கப்படும்
+Show changed characters	மாறிய எழுத்துகளைக் காட்டு
+Within changed lines, the exact characters that differ are marked	மாறிய வரிகளுக்குள், சரியாக வேறுபடும் எழுத்துகள் குறிக்கப்படும்
+Lines only	வரிகள் மட்டும்
+Only whole lines are marked	முழு வரிகள் மட்டுமே குறிக்கப்படும்
+Find code that was moved (blocks of 3 or more lines that appear elsewhere)	நகர்த்தப்பட்ட குறியீட்டைக் கண்டுபிடி (வேறு இடத்தில் தோன்றும் 3 அல்லது அதற்கு மேற்பட்ட வரிகளின் தொகுதிகள்)
+Method	முறை
+Standard	வழக்கமானது
+The smallest set of changes (the Myers method, as in diff and git)	மிகக் குறைந்த மாற்றங்கள் (Myers முறை, diff மற்றும் git-இல் உள்ளது போல)
+Patience	Patience
+Lines up unique lines first, which keeps functions and blocks together in code (as git diff --patience)	முதலில் தனித்துவமான வரிகளை வரிசைப்படுத்தும், இதனால் குறியீட்டில் செயல்பாடுகளும் தொகுதிகளும் சேர்ந்திருக்கும் (git diff --patience போல)
+Reset	மீட்டமை
+Back to the standard options	வழக்கமான விருப்பங்களுக்குத் திரும்பு
+Apply	பயன்படுத்து
+Options · KUDUDIFF	விருப்பங்கள் · KUDUDIFF
+These patterns aren't valid:\n{0}	இந்த வடிவங்கள் செல்லாது:\n{0}
+KUDUDIFF	KUDUDIFF
+Version {0} · Compare two files, see what changed	பதிப்பு {0} · இரண்டு கோப்புகளை ஒப்பிட்டு என்ன மாறியது என்று பாருங்கள்
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	உரிமம்
+MIT · free and open source	MIT · இலவசம், திறந்த மூலம்
+View	பார்
+Source code	மூலக் குறியீடு
+Comparing	ஒப்பிடுகிறது
+Its own engine: the Myers and patience methods, word and character changes, moved code	சொந்த இயந்திரம்: Myers, patience முறைகள், சொல் மற்றும் எழுத்து மாற்றங்கள், நகர்த்தப்பட்ட குறியீடு
+AvalonEdit (MIT licence)	AvalonEdit (MIT உரிமம்)
+Third-party	மூன்றாம் தரப்பு
+Third-party notices	மூன்றாம் தரப்பு அறிவிப்புகள்
+KUDUDIFF works on your computer only. Files are changed only when you save, and saving keeps the previous version as a .bak file unless you turn that off.	KUDUDIFF உங்கள் கணினியில் மட்டுமே வேலை செய்யும். நீங்கள் சேமிக்கும்போது மட்டுமே கோப்புகள் மாறும், நீங்கள் அணைக்காதவரை சேமிக்கும்போது முந்தைய பதிப்பு .bak கோப்பாக வைக்கப்படும்.
+Check for updates	புதுப்பிப்புகளைச் சரிபார்
+Couldn't find any published version yet.	இன்னும் வெளியிடப்பட்ட பதிப்பு எதுவும் கிடைக்கவில்லை.
+KUDUDIFF {0} is available. Open the download page?	KUDUDIFF {0} கிடைக்கிறது. பதிவிறக்கப் பக்கத்தைத் திறக்கவா?
+You have the latest version.	உங்களிடம் சமீபத்திய பதிப்பு உள்ளது.
+Couldn't check for updates. Check your internet connection and try again.	புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.
+{0} ran into a problem it couldn't get past, and has to close.	{0} கடக்க முடியாத ஒரு சிக்கலைச் சந்தித்தது, மூட வேண்டியுள்ளது.
+Java	Java
+Json	Json
+Patch	Patch
+Python	Python
+Batch	Batch
+Bash	Bash
+{0} file	{0} கோப்பு
+{0} files	{0} கோப்புகள்
+{0} file that differs	{0} வேறுபடும் கோப்பு
+{0} files that differ	{0} வேறுபடும் கோப்புகள்
+Word document	Word ஆவணம்
+Excel workbook	Excel பணிப்புத்தகம்
+PowerPoint presentation	PowerPoint விளக்கக்காட்சி
+Text document	உரை ஆவணம்
+Spreadsheet	விரிதாள்
+Presentation	விளக்கக்காட்சி
+"{0}" couldn't be read: it isn't a whole {1} file (it may be damaged, or locked with a password).	"{0}"-ஐப் படிக்க முடியவில்லை: அது முழுமையான {1} கோப்பு அல்ல (சேதமடைந்திருக்கலாம், அல்லது கடவுச்சொல்லால் பூட்டப்பட்டிருக்கலாம்).
+There's no text in this Word document.	இந்த Word ஆவணத்தில் உரை இல்லை.
+Headers	தலைப்புகள்
+Footers	அடிக்குறிப்புப் பட்டைகள்
+Footnotes	அடிக்குறிப்புகள்
+Endnotes	இறுதிக் குறிப்புகள்
+There are no sheets in this Excel workbook.	இந்த Excel பணிப்புத்தகத்தில் தாள்கள் இல்லை.
+Sheet:	தாள்:
+There are no slides in this PowerPoint presentation.	இந்த PowerPoint விளக்கக்காட்சியில் ஸ்லைடுகள் இல்லை.
+Slide {0}	ஸ்லைடு {0}
+Notes:	குறிப்புகள்:
+There's no content in this file.	இந்தக் கோப்பில் உள்ளடக்கம் இல்லை.
+Page {0}	பக்கம் {0}
+"{0}" has no text in it, probably a scan. (KUDUCK can turn a scan into a PDF with text, which can then be compared.)	"{0}"-இல் உரை இல்லை, பெரும்பாலும் ஸ்கேன். (KUDUCK ஒரு ஸ்கேனை உரையுள்ள PDF ஆக மாற்ற முடியும், அதை ஒப்பிடலாம்.)
+"{0}" is locked with a password, so its text can't be read.	"{0}" கடவுச்சொல்லால் பூட்டப்பட்டுள்ளது, எனவே அதன் உரையைப் படிக்க முடியாது.
+"{0}" couldn't be read: it isn't a whole PDF file (it may be damaged).	"{0}"-ஐப் படிக்க முடியவில்லை: அது முழுமையான PDF கோப்பு அல்ல (சேதமடைந்திருக்கலாம்).
+"{0}" is an older Word, Excel or PowerPoint file (from before 2007), which KUDUDIFF can't read. Open it in Office and save it in the newer kind (.docx, .xlsx or .pptx), then compare that.	"{0}" ஒரு பழைய (2007-க்கு முந்தைய) Word, Excel அல்லது PowerPoint கோப்பு, அதை KUDUDIFF-ஆல் படிக்க முடியாது. Office-இல் திறந்து புதிய வகையில் (.docx, .xlsx அல்லது .pptx) சேமித்து, அதை ஒப்பிடுங்கள்.
+A Word, Excel, PowerPoint or PDF file is only shown as text, never saved.	Word, Excel, PowerPoint அல்லது PDF கோப்பு உரையாக மட்டுமே காட்டப்படும், ஒருபோதும் சேமிக்கப்படாது.
+{0}, shown as text · look only	{0}, உரையாகக் காட்டப்படுகிறது · பார்க்க மட்டும்
+"{0}" is a {1} shown as text: it can be looked at, not changed.	"{0}" உரையாகக் காட்டப்படும் ஒரு {1}: பார்க்கலாம், மாற்ற முடியாது.
+Word, Excel, PowerPoint and PDF files	Word, Excel, PowerPoint, PDF கோப்புகள்
+They're compared as text, and can be looked at but not changed.	அவை உரையாக ஒப்பிடப்படும், பார்க்கலாம் ஆனால் மாற்ற முடியாது.
+Excel: compare formulas too (each formula is shown after the cell's value)	Excel: சூத்திரங்களையும் ஒப்பிடு (ஒவ்வொரு சூத்திரமும் கலத்தின் மதிப்புக்குப் பின் காட்டப்படும்)
