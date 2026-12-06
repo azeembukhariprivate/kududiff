@@ -105,6 +105,7 @@ jobs:
           Expect 1 "from a batch file"
           if ($out -notmatch "1 change") { Write-Host "::error::batch file output: $out"; exit 1 }
           Write-Host "The command line works: $out"
+          exit 0
 
       - name: Self-test the app (comparisons, copying, saving, exports, encodings, handing files over, every screen, both themes)
         shell: pwsh
