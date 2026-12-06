@@ -94,8 +94,11 @@ jobs:
           if (-not (Test-Path "$d/folders.html")) { Write-Host "::error::no report"; exit 1 }
           & $com --compare "$d/left/a.txt" 2>$null
           Expect 2 "a wrong command line"
-          & $com --help | Select-Object -First 3
+          $out = & $com --help
           Expect 0 "help"
+          if ($out[0] -notmatch "^KUDUDIFF \d") { Write-Host "::error::help starts with: $($out[0])"; exit 1 }
+          # A script that reads only the first line doesn't leave it waiting.
+          & $com --help | Select-Object -First 1
           # Typed as "kududiff" in a console or a batch file, the .com is found before the .exe and waits.
           Set-Content "$d/try.cmd" "@cd /d `"$((Resolve-Path out/KUDUDIFF).Path)`"`r`n@kududiff --compare `"$d\left\a.txt`" `"$d\right\a.txt`" --brief`r`n@exit /b %errorlevel%"
           $out = cmd /c "$d/try.cmd"

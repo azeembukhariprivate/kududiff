@@ -69,22 +69,34 @@ namespace KuduCli
             }
         }
 
-        /// <summary>Copies what the app writes as it comes.</summary>
+        /// <summary>
+        /// Copies what the app writes as it comes. When whoever reads stops (a script that takes only the first lines),
+        /// the rest is still read and dropped, so the app never waits on a full pipe.
+        /// </summary>
         private static void Copy(Stream from, Stream to)
         {
             var buffer = new byte[4096];
+            var reading = true;
             try
             {
                 int n;
                 while ((n = from.Read(buffer, 0, buffer.Length)) > 0)
                 {
-                    to.Write(buffer, 0, n);
-                    to.Flush();
+                    if (!reading) continue;
+                    try
+                    {
+                        to.Write(buffer, 0, n);
+                        to.Flush();
+                    }
+                    catch (IOException)
+                    {
+                        reading = false;
+                    }
                 }
             }
             catch (IOException)
             {
-                // The console or the file went away.
+                // The app's side closed.
             }
         }
 

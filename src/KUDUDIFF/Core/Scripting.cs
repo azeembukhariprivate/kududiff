@@ -170,14 +170,14 @@ namespace Kududiff.Core
         public static void Line(string text = "")
         {
             Prepare();
-            (Capture ?? _out)?.WriteLine(text);
+            Write(Capture ?? _out, text + Environment.NewLine);
         }
 
         /// <summary>Writes a line saying what went wrong.</summary>
         public static void Problem(string text)
         {
             Prepare();
-            (Capture ?? _error)?.WriteLine(text);
+            Write(Capture ?? _error, text + Environment.NewLine);
         }
 
         /// <summary>Writes the text as it is, for progress on one line ("\r" goes back to its start).</summary>
@@ -185,7 +185,25 @@ namespace Kududiff.Core
         {
             if (Capture != null) return;
             Prepare();
-            _error?.Write(text);
+            Write(_error, text);
+        }
+
+        /// <summary>
+        /// Writes, and carries on when whoever reads has stopped (a script that takes only the first lines): the work
+        /// isn't stopped halfway because nobody reads the rest.
+        /// </summary>
+        private static void Write(TextWriter to, string text)
+        {
+            if (to == null) return;
+            try
+            {
+                to.Write(text);
+            }
+            catch (IOException)
+            {
+                if (to == _out) _out = TextWriter.Null;
+                if (to == _error) _error = TextWriter.Null;
+            }
         }
 
         /// <summary>Opens the outputs the first time: what the app was given, else the console it was started from.</summary>
