@@ -76,8 +76,8 @@ namespace Kududiff.Tests
             Equal(ScriptExit.Found, Script("--compare", P("a.txt"), P("d.txt")).Code, "case and spaces differ");
             Equal(ScriptExit.Done, Script("--compare", P("a.txt"), P("d.txt"), "--ignore-case", "--whitespace", "ends").Code, "unless they don't count");
 
-            var patch = P("out/changes.diff");
-            var report = P("out/report.html");
+            var patch = Path.Combine(dir, "out", "changes.diff");
+            var report = Path.Combine(dir, "out", "report.html");
             var saved = Script("--compare", P("a.txt"), P("b.txt"), "--patch", patch, "--report", report);
             Equal(ScriptExit.Found, saved.Code, "saving still says different");
             Check(File.ReadAllText(patch).Contains("+TWO") && !saved.Output.Contains("+TWO"), "the patch saved instead of printed");
