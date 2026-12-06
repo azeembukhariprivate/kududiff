@@ -311,14 +311,14 @@ namespace Kududiff.Views
                 return panel;
             }
             panel.Children.Add(Code(lines.Take(2).ToList(), "SubtleText"));
-            var more = Ui.Link(Lang.T("… {0} lines the same in all three (show them)", lines.Count - 4), null);
-            more.Margin = new Thickness(0, 2, 0, 2);
-            more.Click += (s, e) =>
+            Button more = null;
+            more = Ui.Link(Lang.T("… {0} lines the same in all three (show them)", lines.Count - 4), (s, e) =>
             {
                 var index = panel.Children.IndexOf(more);
                 panel.Children.RemoveAt(index);
                 panel.Children.Insert(index, Code(lines.Skip(2).Take(lines.Count - 4).ToList(), "SubtleText"));
-            };
+            });
+            more.Margin = new Thickness(0, 2, 0, 2);
             panel.Children.Add(more);
             panel.Children.Add(Code(lines.Skip(lines.Count - 2).ToList(), "SubtleText"));
             return panel;
@@ -359,15 +359,15 @@ namespace Kududiff.Views
             body.Children.Add(sides);
             if (region.Original.Count > 0)
             {
-                var original = Ui.Link(Lang.T("Show the original ({0} line(s))", region.Original.Count), null);
-                original.Margin = new Thickness(0, 6, 0, 0);
-                original.HorizontalAlignment = HorizontalAlignment.Left;
-                original.Click += (s, e) =>
+                Button original = null;
+                original = Ui.Link(Lang.T("Show the original ({0} line(s))", region.Original.Count), (s, e) =>
                 {
                     var index = body.Children.IndexOf(original);
                     body.Children.RemoveAt(index);
                     body.Children.Insert(index, Ui.Column(Ui.Subtle("Original", 11.5, false).Margin(0, 6, 0, 2), Code(region.Original, "SubtleText")));
-                };
+                });
+                original.Margin = new Thickness(0, 6, 0, 0);
+                original.HorizontalAlignment = HorizontalAlignment.Left;
                 body.Children.Add(original);
             }
 
