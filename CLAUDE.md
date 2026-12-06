@@ -86,3 +86,9 @@ The build fails when a copy differs from kudu-common. App-specific details go in
   yourself), Save as / Save over yours (.bak) / Save to the `--output` file. `--merge original yours theirs --output
   result` runs in its own copy (no handover, so a version control tool waits for it) and exits 0 only when saved there
   with every conflict decided (`MergeWindow.Finished`).
+- Command line for scripts (1.6): `Core/Commands.cs` (`--compare a b`: files print a summary and the patch, folders each
+  difference as "different/only-left/only-right/unreadable  path"; `--report`, `--patch`, `--brief`, the ignore options;
+  exit 0 same, 1 different, 2 wrong command line, 3 couldn't) on the shared `ScriptArgs`/`ScriptOutput` (kudu-common's
+  `Core/Scripting.cs`). `Program.Main` runs it before anything else, so no window and no hand-over. `cli/` is
+  kudu-common's console helper, built in the workflow as `KUDUDIFF.com` (it runs the .exe, waits, passes its output and
+  exit code on); the workflow tries it from PowerShell and a batch file. Output stays in English.

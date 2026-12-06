@@ -22,11 +22,14 @@ namespace Kududiff
         ///                                    files picked together (or one now and one later) open in one comparison
         /// KUDUDIFF.exe --register-shell | --unregister   used by the installer
         /// KUDUDIFF.exe --self-test           automated checks for the build
+        /// KUDUDIFF.exe --compare a b ...     for scripts, no window (Core/Commands.cs; --help lists them)
         /// </summary>
         [STAThread]
         public static int Main(string[] args)
         {
             bool Has(string name) => args.Any(a => string.Equals(a, name, StringComparison.OrdinalIgnoreCase));
+
+            if (Commands.IsScript(args)) return Commands.Run(args);
 
             var app = new App();
             if (Has("--self-test")) return app.RunSelfTest();

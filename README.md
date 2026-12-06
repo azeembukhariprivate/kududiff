@@ -42,6 +42,7 @@
 - **Syntax colouring** for C#, C and C++, Java, JavaScript and TypeScript, Python, PowerShell, SQL, HTML, CSS, XML, JSON, YAML, Markdown, INI, PHP, batch files and Bash, in light and dark.
 - **Every kind of text file**: UTF-8 (with or without BOM), UTF-16, UTF-32 and Windows code pages are recognised, and files of up to 200 MB open quickly.
 - **In your language**: English, Malayalam (മലയാളം), Hindi (हिन्दी), Tamil (தமிழ்), Spanish, French, German and Arabic (with the windows mirrored for right-to-left). KUDUDIFF starts in the same language as Windows when it has it; choose another in Settings.
+- **For scripts**: `kududiff --compare` compares two files or folders without a window and says by its exit code whether they differ (see [Command line](#command-line-for-scripts)).
 - **Open files your way**: drop files on either side (or two at once), use Open, pick a recent comparison, or right-click in File Explorer → *Compare with KUDUDIFF* (optional, chosen when installing or in Settings). Select two files (or two folders) and right-click, or pick one now and the second one later.
 - Light and dark themes, following Windows. Text size, word wrap and showing spaces and tabs can be changed in Settings.
 
@@ -55,6 +56,25 @@
 Requires Windows 10 or 11 (the .NET Framework 4.8 it uses is already part of Windows).
 
 You can also start it from a command line: `KUDUDIFF.exe left.txt right.txt`.
+
+## Command line, for scripts
+
+`KUDUDIFF.com`, next to `KUDUDIFF.exe`, runs commands without opening a window, prints what it finds and ends with an
+exit code, so it works in batch files, PowerShell scripts and scheduled tasks. In a console, typing `kududiff` in its
+folder finds it first (installed: `"%LOCALAPPDATA%\Programs\KUDUDIFF\kududiff"`).
+
+```
+kududiff --compare old.txt new.txt                 prints the changes as a patch
+kududiff --compare old.txt new.txt --brief         only "2 changes: 3 lines added, 1 removed."
+kududiff --compare C:\Site D:\Backup\Site          each file that differs or is only on one side
+kududiff --compare a.docx b.docx --report r.html   also saves the side-by-side web page
+kududiff --help                                    every option
+```
+
+Options: `--report <file.html>`, `--patch <file.diff>`, `--brief`, `--whitespace compare|ends|amount|all`,
+`--ignore-case`, `--ignore-blank-lines`, `--ignore <pattern>` and, for folders, `--include-usual`. The exit code is 0
+when they are the same, 1 when they differ, 2 when the command line was wrong and 3 when they couldn't be compared (a
+missing file, say). What it prints is in English, whatever language KUDUDIFF is in, so scripts can read it.
 
 ## Privacy
 
