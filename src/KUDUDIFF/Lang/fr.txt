@@ -356,3 +356,82 @@ A Word, Excel, PowerPoint or PDF file is only shown as text, never saved.	Un fic
 Word, Excel, PowerPoint and PDF files	Fichiers Word, Excel, PowerPoint et PDF
 They're compared as text, and can be looked at but not changed.	Ils sont comparés comme du texte, et peuvent être regardés mais pas modifiés.
 Excel: compare formulas too (each formula is shown after the cell's value)	Excel : comparer aussi les formules (chaque formule est affichée après la valeur de la cellule)
+Merge	Fusionner
+Merge three files: two changed copies of the same file, with the original they came from	Fusionner trois fichiers : deux copies modifiées du même fichier, avec l'original dont elles viennent
+Merge three files	Fusionner trois fichiers
+Previous conflict	Conflit précédent
+Go to the previous conflict (Alt+Up)	Aller au conflit précédent (Alt+Haut)
+Next conflict	Conflit suivant
+Go to the next conflict (Alt+Down)	Aller au conflit suivant (Alt+Bas)
+Yours for the rest	Les vôtres pour le reste
+Use yours for every conflict not decided yet	Utiliser les vôtres pour tous les conflits pas encore décidés
+Theirs for the rest	Les leurs pour le reste
+Use theirs for every conflict not decided yet	Utiliser les leurs pour tous les conflits pas encore décidés
+Save the result to the file it was asked for (Ctrl+S)	Enregistrer le résultat dans le fichier demandé (Ctrl+S)
+Save as…	Enregistrer sous…
+Save the result as a new file (Ctrl+Shift+S)	Enregistrer le résultat dans un nouveau fichier (Ctrl+Maj+S)
+Save over yours	Enregistrer sur le vôtre
+Put the result in your file; the old one is kept as a .bak file when that's on in Settings	Mettre le résultat dans votre fichier ; l'ancien est gardé en fichier .bak si c'est activé dans les Paramètres
+Merge again	Fusionner à nouveau
+Read the three files again and start over (F5)	Relire les trois fichiers et recommencer (F5)
+Original	Original
+Yours	Le vôtre
+Theirs	Le leur
+The file as it was before either change	Le fichier tel qu'il était avant les deux changements
+Your changed copy	Votre copie modifiée
+The other changed copy	L'autre copie modifiée
+Choose three files	Choisissez trois fichiers
+The original, and two copies of it that were changed separately (yours and theirs)	L'original, et deux copies de celui-ci modifiées séparément (la vôtre et la leur)
+Original…	Original…
+Yours…	Le vôtre…
+Theirs…	Le leur…
+Changes made in only one copy are taken by themselves. Where both copies changed the same lines differently, you choose. Or drop the three files here, the original first.	Les changements faits dans une seule copie sont repris d'eux-mêmes. Là où les deux copies ont changé les mêmes lignes différemment, vous choisissez. Ou déposez ici les trois fichiers, l'original en premier.
+Taken by itself	Repris de lui-même
+Conflict	Conflit
+Decided	Décidé
+Save to {0}	Enregistrer dans {0}
+Choose the original file	Choisir le fichier original
+Choose your changed copy	Choisir votre copie modifiée
+Choose their changed copy	Choisir leur copie modifiée
+Only the first three files are used.	Seuls les trois premiers fichiers sont utilisés.
+not chosen yet	pas encore choisi
+{0} is a Word, Excel, PowerPoint or PDF file. Only text and code files can be merged.	{0} est un fichier Word, Excel, PowerPoint ou PDF. Seuls les fichiers texte et de code peuvent être fusionnés.
+{0} couldn't be read: {1}	{0} n'a pas pu être lu : {1}
+All three files are empty.	Les trois fichiers sont vides.
+… {0} lines the same in all three (show them)	… {0} lignes identiques dans les trois (les afficher)
+Changed in yours only: taken	Changé seulement dans le vôtre : repris
+Changed in theirs only: taken	Changé seulement dans le leur : repris
+Changed the same way in both: taken once	Changé de la même façon dans les deux : repris une fois
+{0} line(s) removed:	{0} ligne(s) retirée(s) :
+Conflict {0} of {1}: both copies changed this differently	Conflit {0} sur {1} : les deux copies ont changé ceci différemment
+Show the original ({0} line(s))	Afficher l'original ({0} ligne(s))
+Not decided yet: saved with conflict marks until you choose.	Pas encore décidé : enregistré avec des marques de conflit jusqu'à votre choix.
+Uses: nothing (the lines are left out)	Utilise : rien (les lignes sont laissées de côté)
+Uses:	Utilise :
+Use yours	Utiliser le vôtre
+Use your lines here	Utiliser vos lignes ici
+Use theirs	Utiliser le leur
+Use their lines here	Utiliser leurs lignes ici
+Yours, then theirs	Le vôtre, puis le leur
+Keep both: your lines first	Garder les deux : vos lignes d'abord
+Theirs, then yours	Le leur, puis le vôtre
+Keep both: their lines first	Garder les deux : leurs lignes d'abord
+The original	L'original
+Keep it as it was before either change	Le garder tel qu'il était avant les deux changements
+Write it yourself…	L'écrire vous-même…
+Write the lines to use here	Écrire les lignes à utiliser ici
+(nothing: the lines were removed)	(rien : les lignes ont été retirées)
+Write it yourself	L'écrire vous-même
+These lines go into the result in place of the conflict.	Ces lignes vont dans le résultat à la place du conflit.
+Use these lines	Utiliser ces lignes
+Conflict {0} of {1}	Conflit {0} sur {1}
+{0} conflict(s) decided.	{0} conflit(s) décidé(s).
+Save the merged file	Enregistrer le fichier fusionné
+Put the merged result in {0}?	Mettre le résultat fusionné dans {0} ?
+The old one is kept as a .bak file next to it.	L'ancien est gardé en fichier .bak à côté.
+The old one won't be kept (keeping .bak files is turned off in Settings).	L'ancien ne sera pas gardé (garder des fichiers .bak est désactivé dans les Paramètres).
+{0} conflict(s) aren't decided yet. Save anyway, with conflict marks (<<<<<<< and >>>>>>>) where they are, to finish later?	{0} conflit(s) pas encore décidé(s). Enregistrer quand même, avec des marques de conflit (<<<<<<< et >>>>>>>) à leur place, pour finir plus tard ?
+The merged file couldn't be saved: {0}	Le fichier fusionné n'a pas pu être enregistré : {0}
+{0} change(s) taken by themselves	{0} changement(s) repris d'eux-mêmes
+no conflicts	aucun conflit
+{0} conflict(s), {1} to decide	{0} conflit(s), {1} à décider

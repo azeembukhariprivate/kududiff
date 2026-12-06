@@ -356,3 +356,82 @@ A Word, Excel, PowerPoint or PDF file is only shown as text, never saved.	Un arc
 Word, Excel, PowerPoint and PDF files	Archivos de Word, Excel, PowerPoint y PDF
 They're compared as text, and can be looked at but not changed.	Se comparan como texto, y se pueden ver pero no cambiar.
 Excel: compare formulas too (each formula is shown after the cell's value)	Excel: comparar también las fórmulas (cada fórmula se muestra tras el valor de la celda)
+Merge	Combinar
+Merge three files: two changed copies of the same file, with the original they came from	Combinar tres archivos: dos copias modificadas del mismo archivo, con el original del que salieron
+Merge three files	Combinar tres archivos
+Previous conflict	Conflicto anterior
+Go to the previous conflict (Alt+Up)	Ir al conflicto anterior (Alt+Arriba)
+Next conflict	Conflicto siguiente
+Go to the next conflict (Alt+Down)	Ir al conflicto siguiente (Alt+Abajo)
+Yours for the rest	Los tuyos para el resto
+Use yours for every conflict not decided yet	Usar los tuyos en todos los conflictos aún sin decidir
+Theirs for the rest	Los suyos para el resto
+Use theirs for every conflict not decided yet	Usar los suyos en todos los conflictos aún sin decidir
+Save the result to the file it was asked for (Ctrl+S)	Guardar el resultado en el archivo que se pidió (Ctrl+S)
+Save as…	Guardar como…
+Save the result as a new file (Ctrl+Shift+S)	Guardar el resultado como un archivo nuevo (Ctrl+Mayús+S)
+Save over yours	Guardar sobre el tuyo
+Put the result in your file; the old one is kept as a .bak file when that's on in Settings	Poner el resultado en tu archivo; el antiguo se guarda como archivo .bak si eso está activado en Ajustes
+Merge again	Combinar de nuevo
+Read the three files again and start over (F5)	Leer de nuevo los tres archivos y empezar otra vez (F5)
+Original	Original
+Yours	Tuyo
+Theirs	Suyo
+The file as it was before either change	El archivo tal como era antes de los dos cambios
+Your changed copy	Tu copia modificada
+The other changed copy	La otra copia modificada
+Choose three files	Elige tres archivos
+The original, and two copies of it that were changed separately (yours and theirs)	El original y dos copias suyas que se modificaron por separado (la tuya y la suya)
+Original…	Original…
+Yours…	Tuyo…
+Theirs…	Suyo…
+Changes made in only one copy are taken by themselves. Where both copies changed the same lines differently, you choose. Or drop the three files here, the original first.	Los cambios hechos en una sola copia se toman solos. Donde las dos copias cambiaron las mismas líneas de forma distinta, eliges tú. O suelta aquí los tres archivos, el original primero.
+Taken by itself	Tomado solo
+Conflict	Conflicto
+Decided	Decidido
+Save to {0}	Guardar en {0}
+Choose the original file	Elige el archivo original
+Choose your changed copy	Elige tu copia modificada
+Choose their changed copy	Elige su copia modificada
+Only the first three files are used.	Solo se usan los tres primeros archivos.
+not chosen yet	aún sin elegir
+{0} is a Word, Excel, PowerPoint or PDF file. Only text and code files can be merged.	{0} es un archivo de Word, Excel, PowerPoint o PDF. Solo se pueden combinar archivos de texto y de código.
+{0} couldn't be read: {1}	No se pudo leer {0}: {1}
+All three files are empty.	Los tres archivos están vacíos.
+… {0} lines the same in all three (show them)	… {0} líneas iguales en los tres (mostrarlas)
+Changed in yours only: taken	Cambiado solo en el tuyo: tomado
+Changed in theirs only: taken	Cambiado solo en el suyo: tomado
+Changed the same way in both: taken once	Cambiado igual en los dos: tomado una vez
+{0} line(s) removed:	{0} línea(s) quitada(s):
+Conflict {0} of {1}: both copies changed this differently	Conflicto {0} de {1}: las dos copias cambiaron esto de forma distinta
+Show the original ({0} line(s))	Mostrar el original ({0} línea(s))
+Not decided yet: saved with conflict marks until you choose.	Aún sin decidir: se guarda con marcas de conflicto hasta que elijas.
+Uses: nothing (the lines are left out)	Usa: nada (las líneas se dejan fuera)
+Uses:	Usa:
+Use yours	Usar el tuyo
+Use your lines here	Usar tus líneas aquí
+Use theirs	Usar el suyo
+Use their lines here	Usar sus líneas aquí
+Yours, then theirs	El tuyo y luego el suyo
+Keep both: your lines first	Conservar ambos: tus líneas primero
+Theirs, then yours	El suyo y luego el tuyo
+Keep both: their lines first	Conservar ambos: sus líneas primero
+The original	El original
+Keep it as it was before either change	Dejarlo como estaba antes de los dos cambios
+Write it yourself…	Escribirlo tú…
+Write the lines to use here	Escribir las líneas que se usarán aquí
+(nothing: the lines were removed)	(nada: se quitaron las líneas)
+Write it yourself	Escribirlo tú
+These lines go into the result in place of the conflict.	Estas líneas van al resultado en lugar del conflicto.
+Use these lines	Usar estas líneas
+Conflict {0} of {1}	Conflicto {0} de {1}
+{0} conflict(s) decided.	{0} conflicto(s) decidido(s).
+Save the merged file	Guardar el archivo combinado
+Put the merged result in {0}?	¿Poner el resultado combinado en {0}?
+The old one is kept as a .bak file next to it.	El antiguo se guarda como archivo .bak a su lado.
+The old one won't be kept (keeping .bak files is turned off in Settings).	El antiguo no se guardará (guardar archivos .bak está desactivado en Ajustes).
+{0} conflict(s) aren't decided yet. Save anyway, with conflict marks (<<<<<<< and >>>>>>>) where they are, to finish later?	{0} conflicto(s) aún sin decidir. ¿Guardar de todos modos, con marcas de conflicto (<<<<<<< y >>>>>>>) donde están, para terminar más tarde?
+The merged file couldn't be saved: {0}	No se pudo guardar el archivo combinado: {0}
+{0} change(s) taken by themselves	{0} cambio(s) tomado(s) solos
+no conflicts	sin conflictos
+{0} conflict(s), {1} to decide	{0} conflicto(s), {1} por decidir

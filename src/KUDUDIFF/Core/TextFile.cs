@@ -213,6 +213,17 @@ namespace Kududiff.Core
             StampLength = info.Length;
         }
 
+        /// <summary>
+        /// Saves text into another file (or this one) in this file's encoding; from then on this is that file. With
+        /// <paramref name="backup"/> a file already there is kept as "name.bak".
+        /// </summary>
+        public void SaveAs(string path, string text, bool backup)
+        {
+            if (IsDocument) throw new InvalidOperationException("A Word, Excel, PowerPoint or PDF file is only shown as text, never saved.");
+            Path = System.IO.Path.GetFullPath(path);
+            Save(text, backup);
+        }
+
         // ------------------------------------------------------------------ lines
 
         /// <summary>

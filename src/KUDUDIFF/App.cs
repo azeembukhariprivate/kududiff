@@ -85,8 +85,14 @@ namespace Kududiff
         {
             // The copy that gets the files may bring its window to the front.
             AllowSetForegroundWindow(-1);
-            _hub = Hub.Start(args, received => Dispatcher.BeginInvoke(new Action(() => Handle(received))));
-            if (_hub == null) return 0; // handed to the copy that's already running
+            // A merge asked for by a version control tool runs in its own copy, which ends when its window is closed (the
+            // tool waits for that); everything else goes to the copy already running.
+            var merging = args.Any(a => string.Equals(a, "--merge", StringComparison.OrdinalIgnoreCase));
+            if (!merging)
+            {
+                _hub = Hub.Start(args, received => Dispatcher.BeginInvoke(new Action(() => Handle(received))));
+                if (_hub == null) return 0; // handed to the copy that's already running
+            }
 
             _pickTimer.Tick += (s, e) =>
             {
@@ -103,8 +109,14 @@ namespace Kududiff
                 _early.Clear();
             };
             Exit += (s, e) => _hub?.Dispose();
-            return Run();
+            var code = Run();
+            // For a version control tool: 0 when the merge was saved where it asked, with every conflict decided.
+            if (merging) return _merge != null && _merge.Finished ? 0 : 1;
+            return code;
         }
+
+        /// <summary>The merge asked for on the command line (null when none was).</summary>
+        private MergeWindow _merge;
 
         /// <summary>Runs the self-test instead of the app, and returns its result as the exit code.</summary>
         public int RunSelfTest()
@@ -146,12 +158,27 @@ namespace Kududiff
             }
             var opens = new List<string>();
             var picks = new List<string>();
+            List<string> merge = null;
+            string output = null;
             for (var i = 0; i < args.Length; i++)
             {
                 var a = args[i];
-                if (string.Equals(a, "--pick", StringComparison.OrdinalIgnoreCase) && i + 1 < args.Length) picks.Add(args[++i]);
+                if (string.Equals(a, "--merge", StringComparison.OrdinalIgnoreCase) && i + 3 < args.Length)
+                {
+                    merge = args.Skip(i + 1).Take(3).ToList();
+                    i += 3;
+                }
+                else if (string.Equals(a, "--output", StringComparison.OrdinalIgnoreCase) && i + 1 < args.Length) output = args[++i];
+                else if (string.Equals(a, "--pick", StringComparison.OrdinalIgnoreCase) && i + 1 < args.Length) picks.Add(args[++i]);
                 else if (string.Equals(a, "--report", StringComparison.OrdinalIgnoreCase) && i + 1 < args.Length) _report = args[++i];
                 else if (!a.StartsWith("--")) opens.Add(a);
+            }
+
+            if (merge != null)
+            {
+                _merge = ShowMergeWindow();
+                _merge.Open(merge[0], merge[1], merge[2], output);
+                return;
             }
 
             if (opens.Count >= 2 && Directory.Exists(opens[0]) && Directory.Exists(opens[1]))
@@ -258,6 +285,24 @@ namespace Kududiff
                 if (app.MainWindow == null) app.MainWindow = window;
                 window.Show();
             }
+            Bring(window);
+            return window;
+        }
+
+        /// <summary>A new window for merging three files, shown and in front.</summary>
+        public static MergeWindow ShowMergeWindow()
+        {
+            var app = (App)Current;
+            var window = new MergeWindow();
+            var last = app.Windows.OfType<Window>().LastOrDefault(w => w != window && w.IsVisible && w.WindowState == WindowState.Normal);
+            if (last != null)
+            {
+                window.WindowStartupLocation = WindowStartupLocation.Manual;
+                window.Left = last.Left + 28;
+                window.Top = last.Top + 28;
+            }
+            if (app.MainWindow == null) app.MainWindow = window;
+            window.Show();
             Bring(window);
             return window;
         }

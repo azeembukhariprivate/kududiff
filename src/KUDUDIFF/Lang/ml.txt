@@ -356,3 +356,82 @@ A Word, Excel, PowerPoint or PDF file is only shown as text, never saved.	Word, 
 Word, Excel, PowerPoint and PDF files	Word, Excel, PowerPoint, PDF ഫയലുകൾ
 They're compared as text, and can be looked at but not changed.	അവ ടെക്സ്റ്റായാണ് താരതമ്യം ചെയ്യുന്നത്; നോക്കാം, പക്ഷേ മാറ്റാനാവില്ല.
 Excel: compare formulas too (each formula is shown after the cell's value)	Excel: ഫോർമുലകളും താരതമ്യം ചെയ്യുക (ഓരോ ഫോർമുലയും സെല്ലിന്റെ മൂല്യത്തിന് ശേഷം കാണിക്കും)
+Merge	ലയിപ്പിക്കുക
+Merge three files: two changed copies of the same file, with the original they came from	മൂന്ന് ഫയലുകൾ ലയിപ്പിക്കുക: ഒരേ ഫയലിന്റെ മാറ്റം വരുത്തിയ രണ്ട് പകർപ്പുകൾ, അവ വന്ന മൂലഫയലിനൊപ്പം
+Merge three files	മൂന്ന് ഫയലുകൾ ലയിപ്പിക്കുക
+Previous conflict	മുമ്പത്തെ പൊരുത്തക്കേട്
+Go to the previous conflict (Alt+Up)	മുമ്പത്തെ പൊരുത്തക്കേടിലേക്ക് പോകുക (Alt+Up)
+Next conflict	അടുത്ത പൊരുത്തക്കേട്
+Go to the next conflict (Alt+Down)	അടുത്ത പൊരുത്തക്കേടിലേക്ക് പോകുക (Alt+Down)
+Yours for the rest	ബാക്കിക്ക് നിങ്ങളുടേത്
+Use yours for every conflict not decided yet	ഇനിയും തീരുമാനിക്കാത്ത എല്ലാ പൊരുത്തക്കേടുകൾക്കും നിങ്ങളുടേത് ഉപയോഗിക്കുക
+Theirs for the rest	ബാക്കിക്ക് അവരുടേത്
+Use theirs for every conflict not decided yet	ഇനിയും തീരുമാനിക്കാത്ത എല്ലാ പൊരുത്തക്കേടുകൾക്കും അവരുടേത് ഉപയോഗിക്കുക
+Save the result to the file it was asked for (Ctrl+S)	ഫലം ആവശ്യപ്പെട്ട ഫയലിലേക്ക് സേവ് ചെയ്യുക (Ctrl+S)
+Save as…	ഇങ്ങനെ സേവ് ചെയ്യുക…
+Save the result as a new file (Ctrl+Shift+S)	ഫലം പുതിയ ഫയലായി സേവ് ചെയ്യുക (Ctrl+Shift+S)
+Save over yours	നിങ്ങളുടേതിന് മുകളിൽ സേവ് ചെയ്യുക
+Put the result in your file; the old one is kept as a .bak file when that's on in Settings	ഫലം നിങ്ങളുടെ ഫയലിൽ ഇടുക; ക്രമീകരണങ്ങളിൽ ഓണാണെങ്കിൽ പഴയത് .bak ഫയലായി സൂക്ഷിക്കും
+Merge again	വീണ്ടും ലയിപ്പിക്കുക
+Read the three files again and start over (F5)	മൂന്ന് ഫയലുകളും വീണ്ടും വായിച്ച് ആദ്യം മുതൽ തുടങ്ങുക (F5)
+Original	മൂലം
+Yours	നിങ്ങളുടേത്
+Theirs	അവരുടേത്
+The file as it was before either change	രണ്ട് മാറ്റങ്ങൾക്കും മുമ്പ് ഉണ്ടായിരുന്നതുപോലുള്ള ഫയൽ
+Your changed copy	നിങ്ങൾ മാറ്റം വരുത്തിയ പകർപ്പ്
+The other changed copy	മാറ്റം വരുത്തിയ മറ്റേ പകർപ്പ്
+Choose three files	മൂന്ന് ഫയലുകൾ തിരഞ്ഞെടുക്കുക
+The original, and two copies of it that were changed separately (yours and theirs)	മൂലഫയലും, വെവ്വേറെ മാറ്റം വരുത്തിയ അതിന്റെ രണ്ട് പകർപ്പുകളും (നിങ്ങളുടേതും അവരുടേതും)
+Original…	മൂലം…
+Yours…	നിങ്ങളുടേത്…
+Theirs…	അവരുടേത്…
+Changes made in only one copy are taken by themselves. Where both copies changed the same lines differently, you choose. Or drop the three files here, the original first.	ഒരു പകർപ്പിൽ മാത്രം വരുത്തിയ മാറ്റങ്ങൾ തനിയെ എടുക്കും. രണ്ട് പകർപ്പുകളും ഒരേ വരികൾ വ്യത്യസ്തമായി മാറ്റിയ ഇടങ്ങളിൽ നിങ്ങൾ തിരഞ്ഞെടുക്കുക. അല്ലെങ്കിൽ മൂന്ന് ഫയലുകളും ഇവിടെ ഇടുക, മൂലഫയൽ ആദ്യം.
+Taken by itself	തനിയെ എടുത്തത്
+Conflict	പൊരുത്തക്കേട്
+Decided	തീരുമാനിച്ചു
+Save to {0}	{0}-ലേക്ക് സേവ് ചെയ്യുക
+Choose the original file	മൂലഫയൽ തിരഞ്ഞെടുക്കുക
+Choose your changed copy	നിങ്ങൾ മാറ്റം വരുത്തിയ പകർപ്പ് തിരഞ്ഞെടുക്കുക
+Choose their changed copy	അവർ മാറ്റം വരുത്തിയ പകർപ്പ് തിരഞ്ഞെടുക്കുക
+Only the first three files are used.	ആദ്യത്തെ മൂന്ന് ഫയലുകൾ മാത്രമേ ഉപയോഗിക്കൂ.
+not chosen yet	ഇനിയും തിരഞ്ഞെടുത്തിട്ടില്ല
+{0} is a Word, Excel, PowerPoint or PDF file. Only text and code files can be merged.	{0} ഒരു Word, Excel, PowerPoint അല്ലെങ്കിൽ PDF ഫയലാണ്. ടെക്സ്റ്റ്, കോഡ് ഫയലുകൾ മാത്രമേ ലയിപ്പിക്കാനാകൂ.
+{0} couldn't be read: {1}	{0} വായിക്കാനായില്ല: {1}
+All three files are empty.	മൂന്ന് ഫയലുകളും ശൂന്യമാണ്.
+… {0} lines the same in all three (show them)	… മൂന്നിലും ഒരുപോലെയുള്ള {0} വരികൾ (കാണിക്കുക)
+Changed in yours only: taken	നിങ്ങളുടേതിൽ മാത്രം മാറി: എടുത്തു
+Changed in theirs only: taken	അവരുടേതിൽ മാത്രം മാറി: എടുത്തു
+Changed the same way in both: taken once	രണ്ടിലും ഒരുപോലെ മാറി: ഒരിക്കൽ എടുത്തു
+{0} line(s) removed:	{0} വരി(കൾ) നീക്കി:
+Conflict {0} of {1}: both copies changed this differently	പൊരുത്തക്കേട് {1}-ൽ {0}: രണ്ട് പകർപ്പുകളും ഇത് വ്യത്യസ്തമായി മാറ്റി
+Show the original ({0} line(s))	മൂലം കാണിക്കുക ({0} വരി(കൾ))
+Not decided yet: saved with conflict marks until you choose.	ഇനിയും തീരുമാനിച്ചിട്ടില്ല: നിങ്ങൾ തിരഞ്ഞെടുക്കുന്നതുവരെ പൊരുത്തക്കേട് അടയാളങ്ങളോടെ സേവ് ചെയ്യും.
+Uses: nothing (the lines are left out)	ഉപയോഗിക്കുന്നത്: ഒന്നുമില്ല (വരികൾ ഒഴിവാക്കും)
+Uses:	ഉപയോഗിക്കുന്നത്:
+Use yours	നിങ്ങളുടേത് ഉപയോഗിക്കുക
+Use your lines here	ഇവിടെ നിങ്ങളുടെ വരികൾ ഉപയോഗിക്കുക
+Use theirs	അവരുടേത് ഉപയോഗിക്കുക
+Use their lines here	ഇവിടെ അവരുടെ വരികൾ ഉപയോഗിക്കുക
+Yours, then theirs	നിങ്ങളുടേത്, പിന്നെ അവരുടേത്
+Keep both: your lines first	രണ്ടും സൂക്ഷിക്കുക: നിങ്ങളുടെ വരികൾ ആദ്യം
+Theirs, then yours	അവരുടേത്, പിന്നെ നിങ്ങളുടേത്
+Keep both: their lines first	രണ്ടും സൂക്ഷിക്കുക: അവരുടെ വരികൾ ആദ്യം
+The original	മൂലം
+Keep it as it was before either change	രണ്ട് മാറ്റങ്ങൾക്കും മുമ്പുള്ളതുപോലെ വയ്ക്കുക
+Write it yourself…	സ്വയം എഴുതുക…
+Write the lines to use here	ഇവിടെ ഉപയോഗിക്കേണ്ട വരികൾ എഴുതുക
+(nothing: the lines were removed)	(ഒന്നുമില്ല: വരികൾ നീക്കി)
+Write it yourself	സ്വയം എഴുതുക
+These lines go into the result in place of the conflict.	ഈ വരികൾ പൊരുത്തക്കേടിന് പകരം ഫലത്തിൽ വരും.
+Use these lines	ഈ വരികൾ ഉപയോഗിക്കുക
+Conflict {0} of {1}	പൊരുത്തക്കേട് {1}-ൽ {0}
+{0} conflict(s) decided.	{0} പൊരുത്തക്കേട്(കൾ) തീരുമാനിച്ചു.
+Save the merged file	ലയിപ്പിച്ച ഫയൽ സേവ് ചെയ്യുക
+Put the merged result in {0}?	ലയിപ്പിച്ച ഫലം {0}-ൽ ഇടണോ?
+The old one is kept as a .bak file next to it.	പഴയത് അതിനടുത്ത് .bak ഫയലായി സൂക്ഷിക്കും.
+The old one won't be kept (keeping .bak files is turned off in Settings).	പഴയത് സൂക്ഷിക്കില്ല (.bak ഫയലുകൾ സൂക്ഷിക്കുന്നത് ക്രമീകരണങ്ങളിൽ ഓഫാണ്).
+{0} conflict(s) aren't decided yet. Save anyway, with conflict marks (<<<<<<< and >>>>>>>) where they are, to finish later?	{0} പൊരുത്തക്കേട്(കൾ) ഇനിയും തീരുമാനിച്ചിട്ടില്ല. എങ്കിലും, പിന്നീട് പൂർത്തിയാക്കാൻ, അവയുടെ സ്ഥാനത്ത് പൊരുത്തക്കേട് അടയാളങ്ങളോടെ (<<<<<<<, >>>>>>>) സേവ് ചെയ്യണോ?
+The merged file couldn't be saved: {0}	ലയിപ്പിച്ച ഫയൽ സേവ് ചെയ്യാനായില്ല: {0}
+{0} change(s) taken by themselves	{0} മാറ്റം(ങ്ങൾ) തനിയെ എടുത്തു
+no conflicts	പൊരുത്തക്കേടുകളില്ല
+{0} conflict(s), {1} to decide	{0} പൊരുത്തക്കേട്(കൾ), {1} തീരുമാനിക്കാനുണ്ട്

@@ -356,3 +356,82 @@ A Word, Excel, PowerPoint or PDF file is only shown as text, never saved.	ملف
 Word, Excel, PowerPoint and PDF files	ملفات Word وExcel وPowerPoint وPDF
 They're compared as text, and can be looked at but not changed.	تُقارن كنص، ويمكن النظر إليها دون تغييرها.
 Excel: compare formulas too (each formula is shown after the cell's value)	Excel: قارن الصيغ أيضًا (تُعرض كل صيغة بعد قيمة الخلية)
+Merge	دمج
+Merge three files: two changed copies of the same file, with the original they came from	دمج ثلاثة ملفات: نسختان معدّلتان من الملف نفسه، مع الأصل الذي جاءتا منه
+Merge three files	دمج ثلاثة ملفات
+Previous conflict	التعارض السابق
+Go to the previous conflict (Alt+Up)	الانتقال إلى التعارض السابق (Alt+أعلى)
+Next conflict	التعارض التالي
+Go to the next conflict (Alt+Down)	الانتقال إلى التعارض التالي (Alt+أسفل)
+Yours for the rest	نسختك للباقي
+Use yours for every conflict not decided yet	استخدام نسختك في كل تعارض لم يُحسم بعد
+Theirs for the rest	نسختهم للباقي
+Use theirs for every conflict not decided yet	استخدام نسختهم في كل تعارض لم يُحسم بعد
+Save the result to the file it was asked for (Ctrl+S)	حفظ النتيجة في الملف المطلوب (Ctrl+S)
+Save as…	حفظ باسم…
+Save the result as a new file (Ctrl+Shift+S)	حفظ النتيجة كملف جديد (Ctrl+Shift+S)
+Save over yours	الحفظ فوق نسختك
+Put the result in your file; the old one is kept as a .bak file when that's on in Settings	وضع النتيجة في ملفك؛ يُحفظ القديم كملف .bak إذا كان ذلك مفعّلًا في الإعدادات
+Merge again	الدمج من جديد
+Read the three files again and start over (F5)	قراءة الملفات الثلاثة من جديد والبدء من أوله (F5)
+Original	الأصل
+Yours	نسختك
+Theirs	نسختهم
+The file as it was before either change	الملف كما كان قبل التغييرين
+Your changed copy	نسختك المعدّلة
+The other changed copy	النسخة المعدّلة الأخرى
+Choose three files	اختر ثلاثة ملفات
+The original, and two copies of it that were changed separately (yours and theirs)	الأصل، ونسختان منه عُدّلتا كلٌّ على حدة (نسختك ونسختهم)
+Original…	الأصل…
+Yours…	نسختك…
+Theirs…	نسختهم…
+Changes made in only one copy are taken by themselves. Where both copies changed the same lines differently, you choose. Or drop the three files here, the original first.	التغييرات التي جرت في نسخة واحدة فقط تؤخذ تلقائيًا. وحيث غيّرت النسختان الأسطر نفسها بشكل مختلف، تختار أنت. أو أفلت الملفات الثلاثة هنا، الأصل أولًا.
+Taken by itself	أُخذ تلقائيًا
+Conflict	تعارض
+Decided	حُسم
+Save to {0}	الحفظ في {0}
+Choose the original file	اختر الملف الأصلي
+Choose your changed copy	اختر نسختك المعدّلة
+Choose their changed copy	اختر نسختهم المعدّلة
+Only the first three files are used.	تُستخدم الملفات الثلاثة الأولى فقط.
+not chosen yet	لم يُختر بعد
+{0} is a Word, Excel, PowerPoint or PDF file. Only text and code files can be merged.	{0} ملف Word أو Excel أو PowerPoint أو PDF. لا يمكن دمج إلا ملفات النصوص والبرمجة.
+{0} couldn't be read: {1}	تعذّرت قراءة {0}: {1}
+All three files are empty.	الملفات الثلاثة فارغة.
+… {0} lines the same in all three (show them)	… {0} سطرًا متطابقة في الثلاثة (إظهارها)
+Changed in yours only: taken	تغيّر في نسختك فقط: أُخذ
+Changed in theirs only: taken	تغيّر في نسختهم فقط: أُخذ
+Changed the same way in both: taken once	تغيّر بالطريقة نفسها في الاثنتين: أُخذ مرة واحدة
+{0} line(s) removed:	حُذف {0} سطر:
+Conflict {0} of {1}: both copies changed this differently	التعارض {0} من {1}: غيّرت النسختان هذا بشكل مختلف
+Show the original ({0} line(s))	إظهار الأصل ({0} سطر)
+Not decided yet: saved with conflict marks until you choose.	لم يُحسم بعد: يُحفظ مع علامات التعارض حتى تختار.
+Uses: nothing (the lines are left out)	يستخدم: لا شيء (تُترك الأسطر)
+Uses:	يستخدم:
+Use yours	استخدام نسختك
+Use your lines here	استخدام أسطرك هنا
+Use theirs	استخدام نسختهم
+Use their lines here	استخدام أسطرهم هنا
+Yours, then theirs	نسختك ثم نسختهم
+Keep both: your lines first	الإبقاء على الاثنتين: أسطرك أولًا
+Theirs, then yours	نسختهم ثم نسختك
+Keep both: their lines first	الإبقاء على الاثنتين: أسطرهم أولًا
+The original	الأصل
+Keep it as it was before either change	إبقاؤه كما كان قبل التغييرين
+Write it yourself…	اكتبه بنفسك…
+Write the lines to use here	اكتب الأسطر التي تُستخدم هنا
+(nothing: the lines were removed)	(لا شيء: حُذفت الأسطر)
+Write it yourself	اكتبه بنفسك
+These lines go into the result in place of the conflict.	تدخل هذه الأسطر في النتيجة مكان التعارض.
+Use these lines	استخدام هذه الأسطر
+Conflict {0} of {1}	التعارض {0} من {1}
+{0} conflict(s) decided.	حُسم {0} تعارض.
+Save the merged file	حفظ الملف المدموج
+Put the merged result in {0}?	وضع النتيجة المدموجة في {0}؟
+The old one is kept as a .bak file next to it.	يُحفظ القديم كملف .bak بجانبه.
+The old one won't be kept (keeping .bak files is turned off in Settings).	لن يُحفظ القديم (حفظ ملفات .bak متوقف في الإعدادات).
+{0} conflict(s) aren't decided yet. Save anyway, with conflict marks (<<<<<<< and >>>>>>>) where they are, to finish later?	{0} تعارض لم يُحسم بعد. هل تريد الحفظ على أي حال، مع علامات التعارض (<<<<<<< و >>>>>>>) في أماكنها، لإكماله لاحقًا؟
+The merged file couldn't be saved: {0}	تعذّر حفظ الملف المدموج: {0}
+{0} change(s) taken by themselves	{0} تغيير أُخذ تلقائيًا
+no conflicts	لا تعارضات
+{0} conflict(s), {1} to decide	{0} تعارض، {1} للحسم

@@ -58,7 +58,7 @@ The build fails when a copy differs from kudu-common. App-specific details go in
 - The comparison engine (`Core/Lcs.cs`, `Core/Comparison.cs`, `Core/Export.cs`) is the app's own code and is tested
   against brute force; keep it that way.
 - Scope agreed for v1: two files only, text and code only, no folder compare, no 3-way merge, no Git features (folders came in
-  1.2, Word/Excel/PowerPoint/PDF as text in 1.3; still no 3-way merge or Git features).
+  1.2, Word/Excel/PowerPoint/PDF as text in 1.3, three-way merge in 1.5; still no Git features of its own).
 - Folders (1.2): `Core/FolderCompare.cs` (`FolderComparison.Run`: both trees matched by name, upper and lower case
   ignored; files of the same size read byte by byte; links to folders not followed; the usual names in
   `FolderOptions.UsualLeaveOut` left out unless `ShowLeftOut`; a folder and one inside it are refused) and `FolderCopy`
@@ -77,3 +77,12 @@ The build fails when a copy differs from kudu-common. App-specific details go in
   the texts are in `src/KUDUDIFF/Lang/<code>.txt` (made and checked with kudu-common's `tools/lang.py`). Texts put
   together from pieces (the summary line, the options tooltip) call `Lang.T` on each piece. When adding or changing a
   text, add it to every language file (`tools/lang.py check ../kududiff` says what's missing).
+- Three-way merge (1.5): `Core/Merge.cs` (`Merge3.Run`: the original matched with yours and with theirs by `Lcs.Match`;
+  a line the same in all three where each copy is goes in a Same part, the rest up to the next such line is one side's
+  change (taken), the same change (taken once) or a conflict (lines both put at its start or end taken out of it, as Git
+  does); a change right next to the other side's is a conflict; `MergeResult.Text` writes undecided conflicts with Git's
+  marks, in yours' line breaks). Tested by hand-made cases and 400 made-up files changed in different places on each side.
+  `Views/MergeWindow.cs`: the three files, a card per part (conflicts with Use yours/theirs/both/the original/Write it
+  yourself), Save as / Save over yours (.bak) / Save to the `--output` file. `--merge original yours theirs --output
+  result` runs in its own copy (no handover, so a version control tool waits for it) and exits 0 only when saved there
+  with every conflict decided (`MergeWindow.Finished`).

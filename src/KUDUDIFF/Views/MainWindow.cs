@@ -90,7 +90,7 @@ namespace Kududiff.Views
             root.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
 
             // Header: the name, a new version, recent comparisons, settings and about.
-            var header = Ui.Columns(Ui.Auto, Ui.Star(), Ui.Auto, Ui.Auto, Ui.Auto, Ui.Auto);
+            var header = Ui.Columns(Ui.Auto, Ui.Star(), Ui.Auto, Ui.Auto, Ui.Auto, Ui.Auto, Ui.Auto);
             header.Margin = new Thickness(16, 10, 12, 10);
             header.Children.Add(Ui.Row(LogoTile.Create(26), Ui.Text(AppInfo.Name, 15, bold: true).Margin(10, 0, 0, 0)).At(0, 0));
             _update.Visibility = Visibility.Collapsed;
@@ -99,11 +99,14 @@ namespace Kududiff.Views
             var folders = Ui.Button("Compare folders", "IconFolder", "GhostButton", (s, e) => App.ShowFolderWindow());
             folders.ToolTip = "Compare two folders: which files are the same, different, or on one side only";
             header.Children.Add(folders.At(0, 2));
+            var merge = Ui.Button("Merge", "IconTwoWay", "GhostButton", (s, e) => App.ShowMergeWindow());
+            merge.ToolTip = "Merge three files: two changed copies of the same file, with the original they came from";
+            header.Children.Add(merge.At(0, 3));
             Button recent = null;
             recent = Ui.Button("Recent", "IconHistory", "GhostButton", (s, e) => ShowRecentMenu(recent));
-            header.Children.Add(recent.At(0, 3));
-            header.Children.Add(Ui.Button("Settings", "IconSettings", "GhostButton", (s, e) => new SettingsWindow(this).ShowDialog()).At(0, 4));
-            header.Children.Add(Ui.Button("About", "IconInfo", "GhostButton", (s, e) => About.Show(this)).At(0, 5));
+            header.Children.Add(recent.At(0, 4));
+            header.Children.Add(Ui.Button("Settings", "IconSettings", "GhostButton", (s, e) => new SettingsWindow(this).ShowDialog()).At(0, 5));
+            header.Children.Add(Ui.Button("About", "IconInfo", "GhostButton", (s, e) => About.Show(this)).At(0, 6));
             root.Children.Add(new Border { Child = header, BorderThickness = new Thickness(0, 0, 0, 1) }
                 .Res(Border.BackgroundProperty, "SurfaceBg").Res(Border.BorderBrushProperty, "BorderBrush").At(0));
 

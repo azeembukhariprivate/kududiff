@@ -356,3 +356,82 @@ A Word, Excel, PowerPoint or PDF file is only shown as text, never saved.	Word, 
 Word, Excel, PowerPoint and PDF files	Word, Excel, PowerPoint और PDF फ़ाइलें
 They're compared as text, and can be looked at but not changed.	इनकी तुलना टेक्स्ट के रूप में होती है, इन्हें देखा जा सकता है पर बदला नहीं जा सकता।
 Excel: compare formulas too (each formula is shown after the cell's value)	Excel: फ़ॉर्मूले भी मिलाएँ (हर फ़ॉर्मूला सेल के मान के बाद दिखता है)
+Merge	मिलाएँ
+Merge three files: two changed copies of the same file, with the original they came from	तीन फ़ाइलें मिलाएँ: एक ही फ़ाइल की दो बदली हुई प्रतियाँ, उस मूल फ़ाइल के साथ जिससे वे बनीं
+Merge three files	तीन फ़ाइलें मिलाएँ
+Previous conflict	पिछला टकराव
+Go to the previous conflict (Alt+Up)	पिछले टकराव पर जाएँ (Alt+Up)
+Next conflict	अगला टकराव
+Go to the next conflict (Alt+Down)	अगले टकराव पर जाएँ (Alt+Down)
+Yours for the rest	बाकी के लिए आपका
+Use yours for every conflict not decided yet	जो टकराव अभी तय नहीं हुए, सबमें आपका इस्तेमाल करें
+Theirs for the rest	बाकी के लिए उनका
+Use theirs for every conflict not decided yet	जो टकराव अभी तय नहीं हुए, सबमें उनका इस्तेमाल करें
+Save the result to the file it was asked for (Ctrl+S)	नतीजा उस फ़ाइल में सहेजें जो माँगी गई थी (Ctrl+S)
+Save as…	इस रूप में सहेजें…
+Save the result as a new file (Ctrl+Shift+S)	नतीजा नई फ़ाइल के रूप में सहेजें (Ctrl+Shift+S)
+Save over yours	आपकी फ़ाइल पर सहेजें
+Put the result in your file; the old one is kept as a .bak file when that's on in Settings	नतीजा आपकी फ़ाइल में रखें; सेटिंग्स में चालू होने पर पुरानी फ़ाइल .bak फ़ाइल के रूप में रखी जाती है
+Merge again	फिर से मिलाएँ
+Read the three files again and start over (F5)	तीनों फ़ाइलें फिर से पढ़ें और नए सिरे से शुरू करें (F5)
+Original	मूल
+Yours	आपकी
+Theirs	उनकी
+The file as it was before either change	फ़ाइल वैसी, जैसी दोनों बदलावों से पहले थी
+Your changed copy	आपकी बदली हुई प्रति
+The other changed copy	दूसरी बदली हुई प्रति
+Choose three files	तीन फ़ाइलें चुनें
+The original, and two copies of it that were changed separately (yours and theirs)	मूल फ़ाइल, और उसकी दो प्रतियाँ जो अलग-अलग बदली गईं (आपकी और उनकी)
+Original…	मूल…
+Yours…	आपकी…
+Theirs…	उनकी…
+Changes made in only one copy are taken by themselves. Where both copies changed the same lines differently, you choose. Or drop the three files here, the original first.	जो बदलाव सिर्फ़ एक प्रति में हुए, वे अपने आप ले लिए जाते हैं। जहाँ दोनों प्रतियों ने एक ही पंक्तियाँ अलग-अलग बदलीं, वहाँ आप चुनते हैं। या तीनों फ़ाइलें यहाँ छोड़ें, मूल वाली पहले।
+Taken by itself	अपने आप लिया गया
+Conflict	टकराव
+Decided	तय हुआ
+Save to {0}	{0} में सहेजें
+Choose the original file	मूल फ़ाइल चुनें
+Choose your changed copy	अपनी बदली हुई प्रति चुनें
+Choose their changed copy	उनकी बदली हुई प्रति चुनें
+Only the first three files are used.	केवल पहली तीन फ़ाइलें इस्तेमाल होती हैं।
+not chosen yet	अभी चुनी नहीं गई
+{0} is a Word, Excel, PowerPoint or PDF file. Only text and code files can be merged.	{0} एक Word, Excel, PowerPoint या PDF फ़ाइल है। केवल टेक्स्ट और कोड फ़ाइलें मिलाई जा सकती हैं।
+{0} couldn't be read: {1}	{0} पढ़ी नहीं जा सकी: {1}
+All three files are empty.	तीनों फ़ाइलें खाली हैं।
+… {0} lines the same in all three (show them)	… तीनों में {0} पंक्तियाँ एक जैसी (दिखाएँ)
+Changed in yours only: taken	केवल आपकी में बदला: ले लिया गया
+Changed in theirs only: taken	केवल उनकी में बदला: ले लिया गया
+Changed the same way in both: taken once	दोनों में एक जैसा बदला: एक बार लिया गया
+{0} line(s) removed:	{0} पंक्ति(याँ) हटाई गईं:
+Conflict {0} of {1}: both copies changed this differently	टकराव {1} में से {0}: दोनों प्रतियों ने इसे अलग-अलग बदला
+Show the original ({0} line(s))	मूल दिखाएँ ({0} पंक्ति(याँ))
+Not decided yet: saved with conflict marks until you choose.	अभी तय नहीं हुआ: जब तक आप न चुनें, टकराव के निशानों के साथ सहेजा जाएगा।
+Uses: nothing (the lines are left out)	इस्तेमाल: कुछ नहीं (पंक्तियाँ छोड़ दी जाती हैं)
+Uses:	इस्तेमाल:
+Use yours	आपका इस्तेमाल करें
+Use your lines here	यहाँ अपनी पंक्तियाँ इस्तेमाल करें
+Use theirs	उनका इस्तेमाल करें
+Use their lines here	यहाँ उनकी पंक्तियाँ इस्तेमाल करें
+Yours, then theirs	आपका, फिर उनका
+Keep both: your lines first	दोनों रखें: आपकी पंक्तियाँ पहले
+Theirs, then yours	उनका, फिर आपका
+Keep both: their lines first	दोनों रखें: उनकी पंक्तियाँ पहले
+The original	मूल
+Keep it as it was before either change	इसे वैसा ही रखें जैसा दोनों बदलावों से पहले था
+Write it yourself…	खुद लिखें…
+Write the lines to use here	यहाँ इस्तेमाल होने वाली पंक्तियाँ लिखें
+(nothing: the lines were removed)	(कुछ नहीं: पंक्तियाँ हटा दी गईं)
+Write it yourself	खुद लिखें
+These lines go into the result in place of the conflict.	ये पंक्तियाँ टकराव की जगह नतीजे में जाती हैं।
+Use these lines	ये पंक्तियाँ इस्तेमाल करें
+Conflict {0} of {1}	टकराव {1} में से {0}
+{0} conflict(s) decided.	{0} टकराव तय हुए।
+Save the merged file	मिलाई गई फ़ाइल सहेजें
+Put the merged result in {0}?	मिला हुआ नतीजा {0} में रखें?
+The old one is kept as a .bak file next to it.	पुरानी फ़ाइल उसके पास .bak फ़ाइल के रूप में रखी जाती है।
+The old one won't be kept (keeping .bak files is turned off in Settings).	पुरानी फ़ाइल नहीं रखी जाएगी (.bak फ़ाइलें रखना सेटिंग्स में बंद है)।
+{0} conflict(s) aren't decided yet. Save anyway, with conflict marks (<<<<<<< and >>>>>>>) where they are, to finish later?	{0} टकराव अभी तय नहीं हुए। फिर भी सहेजें, उनकी जगह टकराव के निशानों (<<<<<<< और >>>>>>>) के साथ, ताकि बाद में पूरा कर सकें?
+The merged file couldn't be saved: {0}	मिलाई गई फ़ाइल सहेजी नहीं जा सकी: {0}
+{0} change(s) taken by themselves	{0} बदलाव अपने आप लिए गए
+no conflicts	कोई टकराव नहीं
+{0} conflict(s), {1} to decide	{0} टकराव, {1} तय करने बाकी

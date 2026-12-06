@@ -356,3 +356,82 @@ A Word, Excel, PowerPoint or PDF file is only shown as text, never saved.	Word, 
 Word, Excel, PowerPoint and PDF files	Word, Excel, PowerPoint, PDF கோப்புகள்
 They're compared as text, and can be looked at but not changed.	அவை உரையாக ஒப்பிடப்படும், பார்க்கலாம் ஆனால் மாற்ற முடியாது.
 Excel: compare formulas too (each formula is shown after the cell's value)	Excel: சூத்திரங்களையும் ஒப்பிடு (ஒவ்வொரு சூத்திரமும் கலத்தின் மதிப்புக்குப் பின் காட்டப்படும்)
+Merge	இணை
+Merge three files: two changed copies of the same file, with the original they came from	மூன்று கோப்புகளை இணை: ஒரே கோப்பின் மாற்றப்பட்ட இரண்டு நகல்கள், அவை வந்த மூலக் கோப்புடன்
+Merge three files	மூன்று கோப்புகளை இணை
+Previous conflict	முந்தைய முரண்பாடு
+Go to the previous conflict (Alt+Up)	முந்தைய முரண்பாட்டுக்குச் செல் (Alt+Up)
+Next conflict	அடுத்த முரண்பாடு
+Go to the next conflict (Alt+Down)	அடுத்த முரண்பாட்டுக்குச் செல் (Alt+Down)
+Yours for the rest	மீதிக்கு உங்களுடையது
+Use yours for every conflict not decided yet	இன்னும் முடிவு செய்யாத எல்லா முரண்பாடுகளுக்கும் உங்களுடையதைப் பயன்படுத்து
+Theirs for the rest	மீதிக்கு அவர்களுடையது
+Use theirs for every conflict not decided yet	இன்னும் முடிவு செய்யாத எல்லா முரண்பாடுகளுக்கும் அவர்களுடையதைப் பயன்படுத்து
+Save the result to the file it was asked for (Ctrl+S)	முடிவைக் கேட்கப்பட்ட கோப்பில் சேமி (Ctrl+S)
+Save as…	இவ்வாறு சேமி…
+Save the result as a new file (Ctrl+Shift+S)	முடிவைப் புதிய கோப்பாகச் சேமி (Ctrl+Shift+S)
+Save over yours	உங்களுடையதின் மேல் சேமி
+Put the result in your file; the old one is kept as a .bak file when that's on in Settings	முடிவை உங்கள் கோப்பில் வை; அமைப்புகளில் இயக்கத்தில் இருந்தால் பழையது .bak கோப்பாக வைக்கப்படும்
+Merge again	மீண்டும் இணை
+Read the three files again and start over (F5)	மூன்று கோப்புகளையும் மீண்டும் படித்து, புதிதாகத் தொடங்கு (F5)
+Original	மூலம்
+Yours	உங்களுடையது
+Theirs	அவர்களுடையது
+The file as it was before either change	இரண்டு மாற்றங்களுக்கும் முன்பு இருந்தபடி கோப்பு
+Your changed copy	நீங்கள் மாற்றிய நகல்
+The other changed copy	மாற்றப்பட்ட மற்ற நகல்
+Choose three files	மூன்று கோப்புகளைத் தேர்ந்தெடு
+The original, and two copies of it that were changed separately (yours and theirs)	மூலம், மற்றும் தனித்தனியாக மாற்றப்பட்ட அதன் இரண்டு நகல்கள் (உங்களுடையது, அவர்களுடையது)
+Original…	மூலம்…
+Yours…	உங்களுடையது…
+Theirs…	அவர்களுடையது…
+Changes made in only one copy are taken by themselves. Where both copies changed the same lines differently, you choose. Or drop the three files here, the original first.	ஒரு நகலில் மட்டும் செய்த மாற்றங்கள் தானாக எடுக்கப்படும். இரண்டு நகல்களும் ஒரே வரிகளை வேறுவிதமாக மாற்றிய இடங்களில் நீங்கள் தேர்ந்தெடுப்பீர்கள். அல்லது மூன்று கோப்புகளையும் இங்கே விடுங்கள், மூலம் முதலில்.
+Taken by itself	தானாக எடுக்கப்பட்டது
+Conflict	முரண்பாடு
+Decided	முடிவானது
+Save to {0}	{0}-இல் சேமி
+Choose the original file	மூலக் கோப்பைத் தேர்ந்தெடு
+Choose your changed copy	நீங்கள் மாற்றிய நகலைத் தேர்ந்தெடு
+Choose their changed copy	அவர்கள் மாற்றிய நகலைத் தேர்ந்தெடு
+Only the first three files are used.	முதல் மூன்று கோப்புகள் மட்டுமே பயன்படுத்தப்படும்.
+not chosen yet	இன்னும் தேர்ந்தெடுக்கவில்லை
+{0} is a Word, Excel, PowerPoint or PDF file. Only text and code files can be merged.	{0} ஒரு Word, Excel, PowerPoint அல்லது PDF கோப்பு. உரை, நிரல் கோப்புகளை மட்டுமே இணைக்க முடியும்.
+{0} couldn't be read: {1}	{0}-ஐப் படிக்க முடியவில்லை: {1}
+All three files are empty.	மூன்று கோப்புகளும் காலியாக உள்ளன.
+… {0} lines the same in all three (show them)	… மூன்றிலும் ஒரே மாதிரியான {0} வரிகள் (காட்டு)
+Changed in yours only: taken	உங்களுடையதில் மட்டும் மாறியது: எடுக்கப்பட்டது
+Changed in theirs only: taken	அவர்களுடையதில் மட்டும் மாறியது: எடுக்கப்பட்டது
+Changed the same way in both: taken once	இரண்டிலும் ஒரே மாதிரி மாறியது: ஒருமுறை எடுக்கப்பட்டது
+{0} line(s) removed:	{0} வரி(கள்) நீக்கப்பட்டன:
+Conflict {0} of {1}: both copies changed this differently	முரண்பாடு {0} / {1}: இரண்டு நகல்களும் இதை வேறுவிதமாக மாற்றின
+Show the original ({0} line(s))	மூலத்தைக் காட்டு ({0} வரி(கள்))
+Not decided yet: saved with conflict marks until you choose.	இன்னும் முடிவாகவில்லை: நீங்கள் தேர்ந்தெடுக்கும் வரை முரண்பாட்டுக் குறிகளுடன் சேமிக்கப்படும்.
+Uses: nothing (the lines are left out)	பயன்படுத்துவது: ஒன்றுமில்லை (வரிகள் விடப்படும்)
+Uses:	பயன்படுத்துவது:
+Use yours	உங்களுடையதைப் பயன்படுத்து
+Use your lines here	இங்கே உங்கள் வரிகளைப் பயன்படுத்து
+Use theirs	அவர்களுடையதைப் பயன்படுத்து
+Use their lines here	இங்கே அவர்களின் வரிகளைப் பயன்படுத்து
+Yours, then theirs	உங்களுடையது, பிறகு அவர்களுடையது
+Keep both: your lines first	இரண்டையும் வை: உங்கள் வரிகள் முதலில்
+Theirs, then yours	அவர்களுடையது, பிறகு உங்களுடையது
+Keep both: their lines first	இரண்டையும் வை: அவர்களின் வரிகள் முதலில்
+The original	மூலம்
+Keep it as it was before either change	இரண்டு மாற்றங்களுக்கும் முன்பு இருந்தபடியே வை
+Write it yourself…	நீங்களே எழுதுங்கள்…
+Write the lines to use here	இங்கே பயன்படுத்த வேண்டிய வரிகளை எழுது
+(nothing: the lines were removed)	(ஒன்றுமில்லை: வரிகள் நீக்கப்பட்டன)
+Write it yourself	நீங்களே எழுதுங்கள்
+These lines go into the result in place of the conflict.	இந்த வரிகள் முரண்பாட்டுக்குப் பதிலாக முடிவில் சேரும்.
+Use these lines	இந்த வரிகளைப் பயன்படுத்து
+Conflict {0} of {1}	முரண்பாடு {0} / {1}
+{0} conflict(s) decided.	{0} முரண்பாடு(கள்) முடிவானது.
+Save the merged file	இணைத்த கோப்பைச் சேமி
+Put the merged result in {0}?	இணைத்த முடிவை {0}-இல் வைக்கவா?
+The old one is kept as a .bak file next to it.	பழையது அதன் அருகில் .bak கோப்பாக வைக்கப்படும்.
+The old one won't be kept (keeping .bak files is turned off in Settings).	பழையது வைக்கப்படாது (.bak கோப்புகளை வைப்பது அமைப்புகளில் அணைக்கப்பட்டுள்ளது).
+{0} conflict(s) aren't decided yet. Save anyway, with conflict marks (<<<<<<< and >>>>>>>) where they are, to finish later?	{0} முரண்பாடு(கள்) இன்னும் முடிவாகவில்லை. பிறகு முடிக்க, அவற்றின் இடத்தில் முரண்பாட்டுக் குறிகளுடன் (<<<<<<<, >>>>>>>) எப்படியும் சேமிக்கவா?
+The merged file couldn't be saved: {0}	இணைத்த கோப்பைச் சேமிக்க முடியவில்லை: {0}
+{0} change(s) taken by themselves	{0} மாற்றம்(கள்) தானாக எடுக்கப்பட்டன
+no conflicts	முரண்பாடுகள் இல்லை
+{0} conflict(s), {1} to decide	{0} முரண்பாடு(கள்), {1} முடிவு செய்ய வேண்டும்

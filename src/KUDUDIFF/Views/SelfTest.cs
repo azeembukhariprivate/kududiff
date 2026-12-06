@@ -128,6 +128,7 @@ namespace Demo
             });
             UiRound();
             FolderRound();
+            MergeRound();
             Step("Right-click menu", () =>
             {
                 ShellIntegration.Register();
@@ -616,6 +617,107 @@ namespace Demo
             {
                 if (w != null) w.Close();
                 (Settings.FolderLeaveOut, Settings.FolderShowLeftOut, Settings.FolderHideSame, Settings.KeepBackup) = saved;
+            }
+        }
+
+        /// <summary>
+        /// Three files merged: changes on one side taken by themselves, a conflict decided, saved as a new file and to the
+        /// file asked for (as a version control tool would), with conflict marks while undecided; the window in Tamil.
+        /// </summary>
+        private static void MergeRound()
+        {
+            var dir = MakeFolder("merge", ("original.txt", "title = Shop\ncolour = red\nsize = 1\nprice = 10\nend\n"),
+                ("yours.txt", "title = My shop\ncolour = blue\nsize = 1\nprice = 10\nend\n"),
+                ("theirs.txt", "title = Shop\ncolour = green\nsize = 1\nprice = 12\nend\n"));
+            string P(string name) => Path.Combine(dir, name);
+            var saved = Settings.KeepBackup;
+            Settings.KeepBackup = true;
+            MergeWindow w = null;
+            try
+            {
+                Step("Merge window", () =>
+                {
+                    w = new MergeWindow { SkipQuestions = true };
+                    OffScreen(w);
+                    w.Show();
+                    Pump();
+                    Expect(w.Result == null, "no files yet");
+                    Screenshots.One(w, "Merge three files, before choosing them");
+                });
+                if (w == null) return;
+
+                Step("Merge three files", () =>
+                {
+                    w.Open(P("original.txt"), P("yours.txt"), P("theirs.txt"));
+                    Pump();
+                    var r = w.Result;
+                    Expect(r != null, "a merge");
+                    Expect(r.TakenByThemselves == 2, "the title from yours and the price from theirs, taken by themselves (got " + r.TakenByThemselves + ")");
+                    Expect(r.Conflicts.Count() == 1 && r.Undecided == 1, "one conflict, to decide");
+                    Expect(Texts(w).Any(t => t.Contains("Conflict 1 of 1")), "the conflict is shown");
+                    Screenshots.One(w, "Merge three files");
+                });
+
+                Step("Decide the conflict and save as a new file", () =>
+                {
+                    w.Decide(0, MergeChoice.Theirs);
+                    Pump();
+                    Expect(w.Result.Undecided == 0, "nothing left to decide");
+                    Expect(w.SaveTo(P("merged.txt")), "saved");
+                    Expect(File.ReadAllText(P("merged.txt")) == "title = My shop\ncolour = green\nsize = 1\nprice = 12\nend\n", "both changes and the choice: " + File.ReadAllText(P("merged.txt")));
+                    Expect(File.ReadAllText(P("yours.txt")).Contains("blue"), "yours is left alone");
+                    Screenshots.One(w, "Merge three files, decided");
+                });
+
+                Step("Merge for a version control tool, with conflict marks until decided", () =>
+                {
+                    var tool = new MergeWindow { SkipQuestions = true };
+                    OffScreen(tool);
+                    tool.Show();
+                    tool.Open(P("original.txt"), P("yours.txt"), P("theirs.txt"), P("result.txt"));
+                    Pump();
+                    Expect(tool.SaveTo(tool.OutputPath), "saved undecided");
+                    Expect(!tool.Finished, "not finished while a conflict is undecided");
+                    Expect(Merge3.HasConflictMarks(File.ReadAllText(P("result.txt"))), "the conflict marked in the file");
+                    tool.Decide(0, MergeChoice.Own, new List<string> { "colour = teal" });
+                    Expect(tool.SaveTo(tool.OutputPath) && tool.Finished, "finished once decided");
+                    Expect(File.ReadAllText(P("result.txt")).Contains("colour = teal") && !File.Exists(P("result.txt.bak")), "the written line, and no .bak beside the tool's file");
+                    tool.Close();
+                });
+
+                Step("Save over yours keeps a .bak copy", () =>
+                {
+                    w.Decide(0, MergeChoice.YoursThenTheirs);
+                    Expect(w.SaveTo(P("yours.txt")), "saved over yours");
+                    Expect(File.ReadAllText(P("yours.txt")).Contains("colour = blue\ncolour = green"), "yours, then theirs");
+                    Expect(File.Exists(P("yours.txt.bak")) && File.ReadAllText(P("yours.txt.bak")).Contains("colour = blue\nsize"), "the old one kept as .bak");
+                });
+
+                Step("Merge window in another language: ta", () =>
+                {
+                    LangUi.Use("ta");
+                    try
+                    {
+                        var m = new MergeWindow();
+                        OffScreen(m);
+                        m.Show();
+                        m.Open(P("original.txt"), P("yours.txt.bak"), P("theirs.txt"));
+                        Pump();
+                        var texts = Texts(m);
+                        Expect(!texts.Contains("Use yours") && !texts.Contains("Next conflict"), "no English left on it: " + string.Join(" | ", texts.Take(12)));
+                        Screenshots.One(m, "Merge three files in ta");
+                        m.Close();
+                    }
+                    finally
+                    {
+                        LangUi.Use("en");
+                    }
+                });
+            }
+            finally
+            {
+                w?.Close();
+                Settings.KeepBackup = saved;
             }
         }
 
