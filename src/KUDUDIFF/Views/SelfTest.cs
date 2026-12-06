@@ -626,9 +626,11 @@ namespace Demo
         /// </summary>
         private static void MergeRound()
         {
-            var dir = MakeFolder("merge", ("original.txt", "title = Shop\ncolour = red\nsize = 1\nprice = 10\nend\n"),
-                ("yours.txt", "title = My shop\ncolour = blue\nsize = 1\nprice = 10\nend\n"),
-                ("theirs.txt", "title = Shop\ncolour = green\nsize = 1\nprice = 12\nend\n"));
+            // A line left alone between each change, so the title and the price are each one side's own change (a change
+            // right next to the other side's would be part of the conflict, as in Git).
+            var dir = MakeFolder("merge", ("original.txt", "title = Shop\nowner = Sam\ncolour = red\nsize = 1\nprice = 10\nend\n"),
+                ("yours.txt", "title = My shop\nowner = Sam\ncolour = blue\nsize = 1\nprice = 10\nend\n"),
+                ("theirs.txt", "title = Shop\nowner = Sam\ncolour = green\nsize = 1\nprice = 12\nend\n"));
             string P(string name) => Path.Combine(dir, name);
             var saved = Settings.KeepBackup;
             Settings.KeepBackup = true;
@@ -664,7 +666,7 @@ namespace Demo
                     Pump();
                     Expect(w.Result.Undecided == 0, "nothing left to decide");
                     Expect(w.SaveTo(P("merged.txt")), "saved");
-                    Expect(File.ReadAllText(P("merged.txt")) == "title = My shop\ncolour = green\nsize = 1\nprice = 12\nend\n", "both changes and the choice: " + File.ReadAllText(P("merged.txt")));
+                    Expect(File.ReadAllText(P("merged.txt")) == "title = My shop\nowner = Sam\ncolour = green\nsize = 1\nprice = 12\nend\n", "both changes and the choice: " + File.ReadAllText(P("merged.txt")));
                     Expect(File.ReadAllText(P("yours.txt")).Contains("blue"), "yours is left alone");
                     Screenshots.One(w, "Merge three files, decided");
                 });
@@ -698,10 +700,11 @@ namespace Demo
                     LangUi.Use("ta");
                     try
                     {
+                        // The files are opened before the window is shown, so it's put into the language with its cards.
                         var m = new MergeWindow();
                         OffScreen(m);
-                        m.Show();
                         m.Open(P("original.txt"), P("yours.txt.bak"), P("theirs.txt"));
+                        m.Show();
                         Pump();
                         var texts = Texts(m);
                         Expect(!texts.Contains("Use yours") && !texts.Contains("Next conflict"), "no English left on it: " + string.Join(" | ", texts.Take(12)));
