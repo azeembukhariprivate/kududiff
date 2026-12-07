@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using Microsoft.Win32;
 
 namespace Kududiff.Core
 {
@@ -17,33 +16,13 @@ namespace Kududiff.Core
         /// <summary>A setting as text, or fallback when it isn't there or can't be read.</summary>
         private static string Get(string name, string fallback)
         {
-            try
-            {
-                using (var key = Registry.CurrentUser.OpenSubKey(KeyPath))
-                {
-                    return key?.GetValue(name) as string ?? fallback;
-                }
-            }
-            catch
-            {
-                return fallback;
-            }
+            return SettingsStore.Get(KeyPath, name) ?? fallback;
         }
 
         /// <summary>Keeps a setting (quietly does nothing when the registry can't be written).</summary>
         private static void Set(string name, string value)
         {
-            try
-            {
-                using (var key = Registry.CurrentUser.CreateSubKey(KeyPath))
-                {
-                    key?.SetValue(name, value ?? string.Empty);
-                }
-            }
-            catch
-            {
-                // Settings are best-effort.
-            }
+            SettingsStore.Set(KeyPath, name, value);
         }
 
         /// <summary>A yes/no setting (kept as "1" or "0").</summary>

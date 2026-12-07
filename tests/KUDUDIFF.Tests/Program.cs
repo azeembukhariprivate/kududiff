@@ -303,6 +303,9 @@ namespace Kududiff.Tests
         }
 
         /// <summary>Counts a check, writing what failed.</summary>
+        /// <summary>Portable mode: settings and files next to the app.</summary>
+        private static void TestPortable() => PortableTests.Run();
+
         private static void Check(bool condition, string what)
         {
             if (!condition) throw new Exception("Check failed: " + what);

@@ -51,7 +51,7 @@
 **[Download the installer](https://github.com/azeembukhariprivate/kududiff/releases/latest/download/KUDUDIFF-setup.exe)** (`KUDUDIFF-setup.exe`, always the latest version), or get any of these from the [Releases page](https://github.com/azeembukhariprivate/kududiff/releases/latest):
 
 - `KUDUDIFF-x.y.z-setup.exe` installs KUDUDIFF for your Windows account (no administrator rights needed to install).
-- `KUDUDIFF-x.y.z-portable.zip` runs without installing: unzip it anywhere and open `KUDUDIFF.exe`.
+- `KUDUDIFF-x.y.z-portable.zip` runs without installing: unzip it anywhere (a USB stick, say) and open `KUDUDIFF.exe`. It keeps its settings and everything it saves in a `Data` folder next to it, so nothing is left on the PC. The first time, it brings along the settings and files KUDUDIFF already has on that PC. (Delete `KUDUDIFF.portable` to have it use Windows' usual places instead.)
 
 Requires Windows 10 or 11 (the .NET Framework 4.8 it uses is already part of Windows).
 
